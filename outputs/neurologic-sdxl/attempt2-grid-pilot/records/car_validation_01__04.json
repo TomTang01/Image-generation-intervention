@@ -1,0 +1,306 @@
+{
+  "fingerprint": "19c8fbb890a40ec4109447ef12971ee0b35d2ec576a0bd9e3ab75298ad4a4da1",
+  "sample": {
+    "sample_id": "car_validation_01__04",
+    "prompt_id": "car_validation_01",
+    "category": "car",
+    "family": "car_validation_01_car_parked_at_a_gas_station_fuel_pump",
+    "split": "validation",
+    "test_only_prompt": false,
+    "custom": "car, parked at a gas station, fuel pump,",
+    "seed": 2440114587,
+    "image": "images/car_validation_01__04.png",
+    "activation": "intermediate/activations/car_validation_01__04.npz",
+    "features": "intermediate/features/car_validation_01__04.npy",
+    "validation_only_prompt": true,
+    "test_group": null,
+    "target_concept": null
+  },
+  "call_index": 29,
+  "unet_call_count": 30,
+  "timestep": 33.0,
+  "timesteps": [
+    999.0,
+    966.0,
+    932.0,
+    899.0,
+    866.0,
+    832.0,
+    799.0,
+    766.0,
+    733.0,
+    699.0,
+    666.0,
+    633.0,
+    599.0,
+    566.0,
+    533.0,
+    499.0,
+    466.0,
+    433.0,
+    400.0,
+    366.0,
+    333.0,
+    300.0,
+    266.0,
+    233.0,
+    200.0,
+    166.0,
+    133.0,
+    100.0,
+    67.0,
+    33.0
+  ],
+  "feature_count": 56320,
+  "capture_mode": "grid",
+  "observations": [
+    {
+      "key": "loop_05__mid_block",
+      "module": "mid_block",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__conv_out_input",
+      "module": "conv_out:input",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__mid_block",
+      "module": "mid_block",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__conv_out_input",
+      "module": "conv_out:input",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__mid_block",
+      "module": "mid_block",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__conv_out_input",
+      "module": "conv_out:input",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__mid_block",
+      "module": "mid_block",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__conv_out_input",
+      "module": "conv_out:input",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    }
+  ],
+  "elapsed_seconds": 26.76500000001397,
+  "peak_cuda_allocated_bytes": 4000008704,
+  "peak_cuda_reserved_bytes": 5370806272,
+  "sha256": {
+    "image": "31d03bab1f55bb179d9d25d7af6f9d42f9e6e14a6f11e78ce1b7d54f17b701f8",
+    "activation": "2c5d37b8f71407b105f4ddf100fead221903040645129b3696644cb5b6dbb8d5",
+    "features": "c6a372ac64811fba1fb8b8c1f596938ce9eadf7243c52b69702c692492a164f3"
+  }
+}

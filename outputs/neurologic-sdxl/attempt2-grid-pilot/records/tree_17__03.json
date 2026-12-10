@@ -1,0 +1,306 @@
+{
+  "fingerprint": "19c8fbb890a40ec4109447ef12971ee0b35d2ec576a0bd9e3ab75298ad4a4da1",
+  "sample": {
+    "sample_id": "tree_17__03",
+    "prompt_id": "tree_17",
+    "category": "tree",
+    "family": "tree_17_butterflies_in_the_forrest",
+    "split": "train",
+    "test_only_prompt": false,
+    "custom": "butterflies, in the forrest,",
+    "seed": 4286553354,
+    "image": "images/tree_17__03.png",
+    "activation": "intermediate/activations/tree_17__03.npz",
+    "features": "intermediate/features/tree_17__03.npy",
+    "validation_only_prompt": false,
+    "test_group": null,
+    "target_concept": null
+  },
+  "call_index": 29,
+  "unet_call_count": 30,
+  "timestep": 33.0,
+  "timesteps": [
+    999.0,
+    966.0,
+    932.0,
+    899.0,
+    866.0,
+    832.0,
+    799.0,
+    766.0,
+    733.0,
+    699.0,
+    666.0,
+    633.0,
+    599.0,
+    566.0,
+    533.0,
+    499.0,
+    466.0,
+    433.0,
+    400.0,
+    366.0,
+    333.0,
+    300.0,
+    266.0,
+    233.0,
+    200.0,
+    166.0,
+    133.0,
+    100.0,
+    67.0,
+    33.0
+  ],
+  "feature_count": 56320,
+  "capture_mode": "grid",
+  "observations": [
+    {
+      "key": "loop_05__mid_block",
+      "module": "mid_block",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__conv_out_input",
+      "module": "conv_out:input",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__mid_block",
+      "module": "mid_block",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__conv_out_input",
+      "module": "conv_out:input",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__mid_block",
+      "module": "mid_block",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__conv_out_input",
+      "module": "conv_out:input",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__mid_block",
+      "module": "mid_block",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__conv_out_input",
+      "module": "conv_out:input",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    }
+  ],
+  "elapsed_seconds": 29.171999999991385,
+  "peak_cuda_allocated_bytes": 4000139776,
+  "peak_cuda_reserved_bytes": 5372903424,
+  "sha256": {
+    "image": "cc21e70a32861b186156a4a4f7cd071d317a61d1921bbbba5458e9c6a133d538",
+    "activation": "c737434eaf168f54cacd2950ce9570f4f6f6e1a162472dccec99d92c8e45e8e4",
+    "features": "cf41dfaf8e98c84ffde8780f4ccec3922ac78aaaf5fb464b83f2ac762a6060d0"
+  }
+}

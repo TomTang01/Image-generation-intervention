@@ -1,0 +1,9 @@
+ABSENT
+  OR (conv_out:input[call=25].negative.spatial_max.channel_200 < 0.77929688 AND conv_out:input[call=25].negative.spatial_max.channel_23 < 0.83691406)
+  OR (conv_out:input[call=25].negative.spatial_max.channel_200 < 0.77929688 AND conv_out:input[call=25].negative.spatial_max.channel_23 ≥ 0.83691406 AND conv_out:input[call=25].positive.spatial_mean.channel_310 < -0.00880301)
+  OR (conv_out:input[call=25].negative.spatial_max.channel_200 < 0.77929688 AND conv_out:input[call=25].negative.spatial_max.channel_23 ≥ 0.83691406 AND conv_out:input[call=25].positive.spatial_mean.channel_310 ≥ -0.00880301)
+  OR (conv_out:input[call=25].negative.spatial_max.channel_200 ≥ 0.77929688 AND conv_out:input[call=25].positive.spatial_mean.channel_128 < 0.018302545 AND conv_out:input[call=25].positive.spatial_mean.channel_310 ≥ -0.00880301)
+  OR (conv_out:input[call=25].negative.spatial_max.channel_200 ≥ 0.77929688 AND conv_out:input[call=25].positive.spatial_mean.channel_128 ≥ 0.018302545 AND conv_out:input[call=25].positive.spatial_max.channel_288 < 0.54931641)
+  OR (conv_out:input[call=25].negative.spatial_max.channel_200 ≥ 0.77929688 AND conv_out:input[call=25].positive.spatial_mean.channel_128 ≥ 0.018302545 AND conv_out:input[call=25].positive.spatial_max.channel_288 ≥ 0.54931641)
+PRESENT
+  OR (conv_out:input[call=25].negative.spatial_max.channel_200 ≥ 0.77929688 AND conv_out:input[call=25].positive.spatial_mean.channel_128 < 0.018302545 AND conv_out:input[call=25].positive.spatial_mean.channel_310 < -0.00880301)

@@ -1,0 +1,10 @@
+ABSENT
+  OR (up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_764 < 2.8913403 AND up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_530 < -0.12974507 AND up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_1138 < 2.3557024)
+  OR (up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_764 < 2.8913403 AND up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_530 ≥ -0.12974507 AND up_blocks.0.attentions.2[call=30].positive.spatial_mean.channel_454 < -0.16086787)
+  OR (up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_764 < 2.8913403 AND up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_530 ≥ -0.12974507 AND up_blocks.0.attentions.2[call=30].positive.spatial_mean.channel_454 ≥ -0.16086787)
+  OR (up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_764 ≥ 2.8913403 AND up_blocks.0.attentions.2[call=30].positive.spatial_mean.channel_1085 < 0.50208449 AND up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_530 ≥ -0.12974507)
+PRESENT
+  OR (up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_764 < 2.8913403 AND up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_530 < -0.12974507 AND up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_1138 ≥ 2.3557024)
+  OR (up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_764 ≥ 2.8913403 AND up_blocks.0.attentions.2[call=30].positive.spatial_mean.channel_1085 < 0.50208449 AND up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_530 < -0.12974507)
+  OR (up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_764 ≥ 2.8913403 AND up_blocks.0.attentions.2[call=30].positive.spatial_mean.channel_1085 ≥ 0.50208449 AND up_blocks.0.attentions.2[call=30].positive.spatial_mean.channel_454 < -0.16086787)
+  OR (up_blocks.0.attentions.2[call=30].negative.spatial_mean.channel_764 ≥ 2.8913403 AND up_blocks.0.attentions.2[call=30].positive.spatial_mean.channel_1085 ≥ 0.50208449 AND up_blocks.0.attentions.2[call=30].positive.spatial_mean.channel_454 ≥ -0.16086787)

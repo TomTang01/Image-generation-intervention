@@ -1,0 +1,3248 @@
+{
+  "mode": "intervene",
+  "seed": 12345,
+  "prompt": "masterpiece,best quality,amazing quality,very aesthetic,perfect composition,absurdres,incredibly absurdres,sfw,garden, butterflies,",
+  "negative_prompt": "deformed,lowres, bad anatomy, extra digits, fewer digits, worst quality, bad quality, sketch, jpeg artifacts, signature, watermark, username, conjoined, bad ai-generated,worst detail,low quality,patreon username,patreon logo,artist name,poorly drawn,letterbox,border,nsfw,",
+  "concept": "butterfly",
+  "training_fingerprint": "19c8fbb890a40ec4109447ef12971ee0b35d2ec576a0bd9e3ab75298ad4a4da1",
+  "checkpoint_sha256": "dd08fa32f98d05a2443ca1419e46df1575a0811f6e3b246d9dd47ff20f5eb66a",
+  "implementation_sha256": "0c2c486e51f803dbab3485c407f19d238b9c4132ee823390dcfdd8035c71de22",
+  "settings": {
+    "steps": 30,
+    "scheduler": "DPM++ 2M SDE",
+    "cfg_scale": 3.0,
+    "width": 1024,
+    "height": 1024,
+    "unet_fp8": true,
+    "vae": "models\\sdxl\\juggernautXL_ragnarok\\juggernautXL_ragnarok.safetensors",
+    "compute_dtype": "torch.float16"
+  },
+  "scheduler_configuration": {
+    "num_train_timesteps": 1000,
+    "beta_start": 0.00085,
+    "beta_end": 0.012,
+    "beta_schedule": "scaled_linear",
+    "trained_betas": null,
+    "solver_order": 2,
+    "prediction_type": "epsilon",
+    "thresholding": false,
+    "dynamic_thresholding_ratio": 0.995,
+    "sample_max_value": 1.0,
+    "algorithm_type": "sde-dpmsolver++",
+    "solver_type": "midpoint",
+    "lower_order_final": true,
+    "euler_at_final": false,
+    "use_karras_sigmas": false,
+    "use_exponential_sigmas": false,
+    "use_beta_sigmas": false,
+    "use_lu_lambdas": false,
+    "use_flow_sigmas": false,
+    "flow_shift": 1.0,
+    "final_sigmas_type": "zero",
+    "lambda_min_clipped": "-Infinity",
+    "variance_type": null,
+    "timestep_spacing": "linspace",
+    "steps_offset": 1,
+    "rescale_betas_zero_snr": false,
+    "use_dynamic_shifting": false,
+    "time_shift_type": "exponential",
+    "_use_default_values": [
+      "rescale_betas_zero_snr",
+      "sample_max_value",
+      "time_shift_type",
+      "euler_at_final",
+      "use_beta_sigmas",
+      "use_lu_lambdas",
+      "flow_shift",
+      "dynamic_thresholding_ratio",
+      "use_karras_sigmas",
+      "use_exponential_sigmas",
+      "use_flow_sigmas",
+      "trained_betas",
+      "solver_type",
+      "variance_type",
+      "thresholding",
+      "use_dynamic_shifting",
+      "lambda_min_clipped",
+      "final_sigmas_type",
+      "timestep_spacing",
+      "lower_order_final"
+    ]
+  },
+  "timesteps": [
+    999.0,
+    966.0,
+    932.0,
+    899.0,
+    866.0,
+    832.0,
+    799.0,
+    766.0,
+    733.0,
+    699.0,
+    666.0,
+    633.0,
+    599.0,
+    566.0,
+    533.0,
+    499.0,
+    466.0,
+    433.0,
+    400.0,
+    366.0,
+    333.0,
+    300.0,
+    266.0,
+    233.0,
+    200.0,
+    166.0,
+    133.0,
+    100.0,
+    67.0,
+    33.0
+  ],
+  "versions": {
+    "torch": "2.14.1+cu126",
+    "diffusers": "0.43.0",
+    "numpy": "2.5.4"
+  },
+  "denoising_seconds": 20.187000000005355,
+  "intervention": {
+    "concept": "butterfly",
+    "config": {
+      "policy": "strong",
+      "projection": "boundary",
+      "bounds": null,
+      "max_trials": 128,
+      "projection_retries": 6,
+      "mean_iterations": 48,
+      "margin": 1e-05,
+      "seed": 20261123,
+      "call_policy": "trained_only"
+    },
+    "call_mapping": [
+      {
+        "call": 1,
+        "tree_call": null
+      },
+      {
+        "call": 2,
+        "tree_call": null
+      },
+      {
+        "call": 3,
+        "tree_call": null
+      },
+      {
+        "call": 4,
+        "tree_call": null
+      },
+      {
+        "call": 5,
+        "tree_call": 5
+      },
+      {
+        "call": 6,
+        "tree_call": null
+      },
+      {
+        "call": 7,
+        "tree_call": null
+      },
+      {
+        "call": 8,
+        "tree_call": null
+      },
+      {
+        "call": 9,
+        "tree_call": null
+      },
+      {
+        "call": 10,
+        "tree_call": null
+      },
+      {
+        "call": 11,
+        "tree_call": null
+      },
+      {
+        "call": 12,
+        "tree_call": null
+      },
+      {
+        "call": 13,
+        "tree_call": null
+      },
+      {
+        "call": 14,
+        "tree_call": null
+      },
+      {
+        "call": 15,
+        "tree_call": 15
+      },
+      {
+        "call": 16,
+        "tree_call": null
+      },
+      {
+        "call": 17,
+        "tree_call": null
+      },
+      {
+        "call": 18,
+        "tree_call": null
+      },
+      {
+        "call": 19,
+        "tree_call": null
+      },
+      {
+        "call": 20,
+        "tree_call": null
+      },
+      {
+        "call": 21,
+        "tree_call": null
+      },
+      {
+        "call": 22,
+        "tree_call": null
+      },
+      {
+        "call": 23,
+        "tree_call": null
+      },
+      {
+        "call": 24,
+        "tree_call": null
+      },
+      {
+        "call": 25,
+        "tree_call": 25
+      },
+      {
+        "call": 26,
+        "tree_call": null
+      },
+      {
+        "call": 27,
+        "tree_call": null
+      },
+      {
+        "call": 28,
+        "tree_call": null
+      },
+      {
+        "call": 29,
+        "tree_call": null
+      },
+      {
+        "call": 30,
+        "tree_call": 30
+      }
+    ],
+    "observe_only": false,
+    "forest_path": "E:\\cs521 - project\\project\\outputs\\neurologic-sdxl\\attempt2-grid-pilot\\analysis\\decision_forest\\unweighted\\multiple_layers_multiple_loops\\butterfly_forest.json",
+    "forest_sha256": "9e68c4963329d2b63d9bb4b2a56442fc02c37e0b1d5a303d878e3217cc32100c",
+    "schema_sha256": "c1ea657c4980a9429586481d6e179ce37c6a2e0349fee516de5d8d231f794a4f",
+    "simplification": [
+      {
+        "tree_id": "mid_block@5",
+        "original_nodes": 49,
+        "simplified_nodes": 29
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@5",
+        "original_nodes": 43,
+        "simplified_nodes": 33
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@5",
+        "original_nodes": 51,
+        "simplified_nodes": 35
+      },
+      {
+        "tree_id": "conv_out:input@5",
+        "original_nodes": 15,
+        "simplified_nodes": 7
+      },
+      {
+        "tree_id": "mid_block@15",
+        "original_nodes": 49,
+        "simplified_nodes": 35
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@15",
+        "original_nodes": 45,
+        "simplified_nodes": 31
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@15",
+        "original_nodes": 51,
+        "simplified_nodes": 25
+      },
+      {
+        "tree_id": "conv_out:input@15",
+        "original_nodes": 47,
+        "simplified_nodes": 15
+      },
+      {
+        "tree_id": "mid_block@25",
+        "original_nodes": 47,
+        "simplified_nodes": 39
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@25",
+        "original_nodes": 51,
+        "simplified_nodes": 33
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@25",
+        "original_nodes": 53,
+        "simplified_nodes": 33
+      },
+      {
+        "tree_id": "conv_out:input@25",
+        "original_nodes": 13,
+        "simplified_nodes": 11
+      },
+      {
+        "tree_id": "mid_block@30",
+        "original_nodes": 53,
+        "simplified_nodes": 37
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@30",
+        "original_nodes": 55,
+        "simplified_nodes": 39
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@30",
+        "original_nodes": 53,
+        "simplified_nodes": 39
+      },
+      {
+        "tree_id": "conv_out:input@30",
+        "original_nodes": 15,
+        "simplified_nodes": 7
+      }
+    ],
+    "events": [
+      {
+        "tree_id": "mid_block@5",
+        "module": "mid_block",
+        "call": 5,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 3220,
+            "branch": "positive",
+            "channel": 660,
+            "statistic": "spatial_mean",
+            "target": 0.052978515625,
+            "retry": 0,
+            "feasible": true,
+            "projection": "boundary",
+            "direction": -1,
+            "map_min": -8.8359375,
+            "map_max": 10.8359375,
+            "actual": 0.05299067497253418,
+            "prediction": 0
+          }
+        ],
+        "l2": 895.1125396253983,
+        "reset": true,
+        "reset_maps": [
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -10.890625,
+            "map_max": 11.2734375,
+            "lower": -10.890625,
+            "upper": 11.2734375,
+            "feasible": true,
+            "effective_lower": -10.890625,
+            "effective_upper": 11.2734375,
+            "branch": "positive",
+            "channel": 73
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -19.375,
+            "map_max": 8.7109375,
+            "lower": -19.375,
+            "upper": 8.7109375,
+            "feasible": true,
+            "effective_lower": -19.375,
+            "effective_upper": 8.7109375,
+            "branch": "positive",
+            "channel": 202
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -11.15625,
+            "map_max": 9.8828125,
+            "lower": -11.15625,
+            "upper": 9.8828125,
+            "feasible": true,
+            "effective_lower": -11.15625,
+            "effective_upper": 9.8828125,
+            "branch": "positive",
+            "channel": 335
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -15.734375,
+            "map_max": 8.234375,
+            "lower": -15.734375,
+            "upper": 8.234375,
+            "feasible": true,
+            "effective_lower": -15.734375,
+            "effective_upper": 8.234375,
+            "branch": "positive",
+            "channel": 430
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -7.703125,
+            "map_max": 12.5625,
+            "lower": -7.703125,
+            "upper": 12.5625,
+            "feasible": true,
+            "effective_lower": -7.703125,
+            "effective_upper": 12.5625,
+            "branch": "positive",
+            "channel": 484
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -7.71875,
+            "map_max": 9.8125,
+            "lower": -7.71875,
+            "upper": 9.8125,
+            "feasible": true,
+            "effective_lower": -7.71875,
+            "effective_upper": 9.8125,
+            "branch": "positive",
+            "channel": 527
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -8.859375,
+            "map_max": 10.859375,
+            "lower": -8.859375,
+            "upper": 10.859375,
+            "feasible": true,
+            "effective_lower": -8.859375,
+            "effective_upper": 10.859375,
+            "branch": "positive",
+            "channel": 660
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -10.4453125,
+            "map_max": 7.890625,
+            "lower": -10.4453125,
+            "upper": 7.890625,
+            "feasible": true,
+            "effective_lower": -10.4453125,
+            "effective_upper": 7.890625,
+            "branch": "positive",
+            "channel": 834
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -7.9609375,
+            "map_max": 8.625,
+            "lower": -7.9609375,
+            "upper": 17.25,
+            "feasible": true,
+            "effective_lower": -7.9609375,
+            "effective_upper": 17.25,
+            "branch": "positive",
+            "channel": 971
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -12.6015625,
+            "map_max": 9.734375,
+            "lower": -12.6015625,
+            "upper": 9.734375,
+            "feasible": true,
+            "effective_lower": -12.6015625,
+            "effective_upper": 9.734375,
+            "branch": "positive",
+            "channel": 1006
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -7.02734375,
+            "map_max": 13.5546875,
+            "lower": -7.02734375,
+            "upper": 27.109375,
+            "feasible": true,
+            "effective_lower": -7.02734375,
+            "effective_upper": 27.109375,
+            "branch": "positive",
+            "channel": 1045
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -12.453125,
+            "map_max": 10.8984375,
+            "lower": -12.453125,
+            "upper": 10.8984375,
+            "feasible": true,
+            "effective_lower": -12.453125,
+            "effective_upper": 10.8984375,
+            "branch": "positive",
+            "channel": 1252
+          }
+        ],
+        "before_features": {
+          "2633": -1.1988070011138916,
+          "2762": -2.6629981994628906,
+          "2895": 1.1836369037628174,
+          "2990": -2.758955955505371,
+          "3044": 2.2075281143188477,
+          "3087": 0.9464282393455505,
+          "3220": 0.32011204957962036,
+          "3394": -0.26404887437820435,
+          "3566": -0.15922623872756958,
+          "3812": -1.4224098920822144,
+          "4811": 8.625,
+          "4885": 13.5546875
+        },
+        "after_features": {
+          "2633": 0.2706204056739807,
+          "2762": -5.560567855834961,
+          "2895": -0.7957859039306641,
+          "2990": -4.079681396484375,
+          "3044": 2.296518564224243,
+          "3087": 1.0920343399047852,
+          "3220": 0.05299067497253418,
+          "3394": -1.4271489381790161,
+          "3566": -1.7464802265167236,
+          "3812": -0.7370269298553467,
+          "4811": 17.234375,
+          "4885": 27.046875
+        },
+        "tree_call": 5,
+        "reused_tree": false,
+        "timestep": 866.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@5",
+        "module": "up_blocks.0.attentions.2",
+        "call": 5,
+        "before": 1,
+        "after": 0,
+        "status": "reset_negative",
+        "trials": [],
+        "l2": 471.282403347257,
+        "reset": true,
+        "reset_maps": [
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -4.10546875,
+            "map_max": 6.34765625,
+            "lower": -4.10546875,
+            "upper": 6.34765625,
+            "feasible": true,
+            "effective_lower": -4.10546875,
+            "effective_upper": 6.34765625,
+            "branch": "positive",
+            "channel": 12
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -5.28515625,
+            "map_max": 4.33203125,
+            "lower": -5.28515625,
+            "upper": 4.33203125,
+            "feasible": true,
+            "effective_lower": -5.28515625,
+            "effective_upper": 4.33203125,
+            "branch": "positive",
+            "channel": 42
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -5.2109375,
+            "map_max": 6.81640625,
+            "lower": -5.2109375,
+            "upper": 6.81640625,
+            "feasible": true,
+            "effective_lower": -5.2109375,
+            "effective_upper": 6.81640625,
+            "branch": "positive",
+            "channel": 204
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -14.0546875,
+            "map_max": 6.1875,
+            "lower": -14.0546875,
+            "upper": 6.1875,
+            "feasible": true,
+            "effective_lower": -14.0546875,
+            "effective_upper": 6.1875,
+            "branch": "positive",
+            "channel": 288
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -2.6796875,
+            "map_max": 6.375,
+            "lower": -2.6796875,
+            "upper": 6.375,
+            "feasible": true,
+            "effective_lower": -2.6796875,
+            "effective_upper": 6.375,
+            "branch": "positive",
+            "channel": 372
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -6.0,
+            "map_max": 3.322265625,
+            "lower": -6.0,
+            "upper": 3.322265625,
+            "feasible": true,
+            "effective_lower": -6.0,
+            "effective_upper": 3.322265625,
+            "branch": "positive",
+            "channel": 405
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -3.751953125,
+            "map_max": 6.3359375,
+            "lower": -3.751953125,
+            "upper": 6.3359375,
+            "feasible": true,
+            "effective_lower": -3.751953125,
+            "effective_upper": 6.3359375,
+            "branch": "positive",
+            "channel": 420
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -9.5234375,
+            "map_max": 2.169921875,
+            "lower": -9.5234375,
+            "upper": 2.169921875,
+            "feasible": true,
+            "effective_lower": -9.5234375,
+            "effective_upper": 2.169921875,
+            "branch": "positive",
+            "channel": 596
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -3.498046875,
+            "map_max": 6.1484375,
+            "lower": -3.498046875,
+            "upper": 6.1484375,
+            "feasible": true,
+            "effective_lower": -3.498046875,
+            "effective_upper": 6.1484375,
+            "branch": "positive",
+            "channel": 662
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -5.921875,
+            "map_max": 5.76171875,
+            "lower": -5.921875,
+            "upper": 5.76171875,
+            "feasible": true,
+            "effective_lower": -5.921875,
+            "effective_upper": 5.76171875,
+            "branch": "positive",
+            "channel": 1094
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -4.8671875,
+            "map_max": 4.62109375,
+            "lower": -4.8671875,
+            "upper": 4.62109375,
+            "feasible": true,
+            "effective_lower": -4.8671875,
+            "effective_upper": 4.62109375,
+            "branch": "positive",
+            "channel": 1104
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -6.0234375,
+            "map_max": 3.615234375,
+            "lower": -6.0234375,
+            "upper": 3.615234375,
+            "feasible": true,
+            "effective_lower": -6.0234375,
+            "effective_upper": 3.615234375,
+            "branch": "positive",
+            "channel": 1146
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -5.1875,
+            "map_max": 4.3359375,
+            "lower": -5.1875,
+            "upper": 4.3359375,
+            "feasible": true,
+            "effective_lower": -5.1875,
+            "effective_upper": 4.3359375,
+            "branch": "positive",
+            "channel": 1168
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -7.8125,
+            "map_max": 7.390625,
+            "lower": -7.8125,
+            "upper": 7.390625,
+            "feasible": true,
+            "effective_lower": -7.8125,
+            "effective_upper": 7.390625,
+            "branch": "positive",
+            "channel": 1268
+          }
+        ],
+        "before_features": {
+          "2572": 0.4617133140563965,
+          "2602": -0.02414602041244507,
+          "2764": 0.3102388381958008,
+          "2848": -3.3275415897369385,
+          "2932": 1.5687634944915771,
+          "2965": -1.75495445728302,
+          "2980": 0.8137673139572144,
+          "3156": -2.1741199493408203,
+          "3222": 0.21625280380249023,
+          "3654": -0.3471476435661316,
+          "3664": -0.11824914813041687,
+          "3706": -0.9939844012260437,
+          "3728": 0.10283564031124115,
+          "3828": -1.1508982181549072
+        },
+        "after_features": {
+          "2572": 1.072202444076538,
+          "2602": -0.5084861516952515,
+          "2764": 0.7052108645439148,
+          "2848": -4.02573299407959,
+          "2932": 1.8019740581512451,
+          "2965": -1.5084913969039917,
+          "2980": 1.4088714122772217,
+          "3156": -3.7514710426330566,
+          "3222": 1.3675423860549927,
+          "3654": 0.23793266713619232,
+          "3664": -0.089473657310009,
+          "3706": -1.1364880800247192,
+          "3728": -0.3991019129753113,
+          "3828": -0.15068520605564117
+        },
+        "tree_call": 5,
+        "reused_tree": false,
+        "timestep": 866.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@5",
+        "module": "up_blocks.1.attentions.2",
+        "call": 5,
+        "before": 0,
+        "after": 0,
+        "status": "negative",
+        "trials": [],
+        "l2": 0.0,
+        "reset": false,
+        "reset_maps": [],
+        "before_features": {
+          "1282": -0.20094045996665955,
+          "1334": 0.3155786991119385,
+          "1362": -0.03285390883684158,
+          "1364": -0.17946162819862366,
+          "1394": -0.14118406176567078,
+          "1429": 0.06192343309521675,
+          "1440": 0.22315053641796112,
+          "1495": -0.3478878140449524,
+          "1540": -0.3012239933013916,
+          "1628": 0.2286653071641922,
+          "1640": 0.49623847007751465,
+          "1707": 0.1054144874215126,
+          "1796": 0.010526016354560852,
+          "1840": 0.20910727977752686
+        },
+        "after_features": {
+          "1282": -0.20094045996665955,
+          "1334": 0.3155786991119385,
+          "1362": -0.03285390883684158,
+          "1364": -0.17946162819862366,
+          "1394": -0.14118406176567078,
+          "1429": 0.06192343309521675,
+          "1440": 0.22315053641796112,
+          "1495": -0.3478878140449524,
+          "1540": -0.3012239933013916,
+          "1628": 0.2286653071641922,
+          "1640": 0.49623847007751465,
+          "1707": 0.1054144874215126,
+          "1796": 0.010526016354560852,
+          "1840": 0.20910727977752686
+        },
+        "tree_call": 5,
+        "reused_tree": false,
+        "timestep": 866.0,
+        "shape": [
+          2,
+          640,
+          64,
+          64
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "conv_out:input@5",
+        "module": "conv_out:input",
+        "call": 5,
+        "before": 1,
+        "after": 0,
+        "status": "reset_negative",
+        "trials": [],
+        "l2": 71.6222867588314,
+        "reset": true,
+        "reset_maps": [
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -0.179443359375,
+            "map_max": 0.261474609375,
+            "lower": -0.179443359375,
+            "upper": 0.261474609375,
+            "feasible": true,
+            "effective_lower": -0.179443359375,
+            "effective_upper": 0.261474609375,
+            "branch": "negative",
+            "channel": 165
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -0.2705078125,
+            "map_max": 0.78759765625,
+            "lower": -0.2705078125,
+            "upper": 0.78759765625,
+            "feasible": true,
+            "effective_lower": -0.2705078125,
+            "effective_upper": 0.78759765625,
+            "branch": "positive",
+            "channel": 92
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -0.276123046875,
+            "map_max": 0.73828125,
+            "lower": -0.276123046875,
+            "upper": 0.73828125,
+            "feasible": true,
+            "effective_lower": -0.276123046875,
+            "effective_upper": 0.73828125,
+            "branch": "positive",
+            "channel": 242
+          }
+        ],
+        "before_features": {
+          "165": -0.008179118856787682,
+          "732": 0.050430893898010254,
+          "882": 0.05430667847394943
+        },
+        "after_features": {
+          "165": 0.040264539420604706,
+          "732": 0.2561988830566406,
+          "882": 0.23070237040519714
+        },
+        "tree_call": 5,
+        "reused_tree": false,
+        "timestep": 866.0,
+        "shape": [
+          2,
+          320,
+          128,
+          128
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "mid_block@15",
+        "module": "mid_block",
+        "call": 15,
+        "before": 0,
+        "after": 0,
+        "status": "negative",
+        "trials": [],
+        "l2": 0.0,
+        "reset": false,
+        "reset_maps": [],
+        "before_features": {
+          "1138": -0.649176836013794,
+          "1479": 26.9375,
+          "2656": 0.10299932956695557,
+          "2895": 2.608121871948242,
+          "2990": 0.001080155372619629,
+          "3063": -1.8600372076034546,
+          "3554": -0.5347473621368408,
+          "3649": 0.5522653460502625,
+          "4057": 24.15625,
+          "4152": 13.5078125,
+          "4314": 17.515625,
+          "4707": 16.875,
+          "4922": 20.6875
+        },
+        "after_features": {
+          "1138": -0.649176836013794,
+          "1479": 26.9375,
+          "2656": 0.10299932956695557,
+          "2895": 2.608121871948242,
+          "2990": 0.001080155372619629,
+          "3063": -1.8600372076034546,
+          "3554": -0.5347473621368408,
+          "3649": 0.5522653460502625,
+          "4057": 24.15625,
+          "4152": 13.5078125,
+          "4314": 17.515625,
+          "4707": 16.875,
+          "4922": 20.6875
+        },
+        "tree_call": 15,
+        "reused_tree": false,
+        "timestep": 533.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@15",
+        "module": "up_blocks.0.attentions.2",
+        "call": 15,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 3555,
+            "branch": "positive",
+            "channel": 995,
+            "statistic": "spatial_mean",
+            "target": 0.18212890625,
+            "retry": 0,
+            "feasible": true,
+            "projection": "boundary",
+            "direction": 1,
+            "map_min": -9.234375,
+            "map_max": 8.7421875,
+            "actual": 0.18209338188171387,
+            "prediction": 0
+          }
+        ],
+        "l2": 851.5289356843496,
+        "reset": true,
+        "reset_maps": [
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -6.8671875,
+            "map_max": 5.921875,
+            "lower": -6.8671875,
+            "upper": 5.921875,
+            "feasible": true,
+            "effective_lower": -6.8671875,
+            "effective_upper": 5.921875,
+            "branch": "negative",
+            "channel": 103
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -8.171875,
+            "map_max": 7.4765625,
+            "lower": -8.171875,
+            "upper": 14.953125,
+            "feasible": true,
+            "effective_lower": -8.171875,
+            "effective_upper": 14.953125,
+            "branch": "negative",
+            "channel": 112
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -8.8359375,
+            "map_max": 9.2734375,
+            "lower": -8.8359375,
+            "upper": 9.2734375,
+            "feasible": true,
+            "effective_lower": -8.8359375,
+            "effective_upper": 9.2734375,
+            "branch": "negative",
+            "channel": 512
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -10.5859375,
+            "map_max": 11.5078125,
+            "lower": -10.5859375,
+            "upper": 11.5078125,
+            "feasible": true,
+            "effective_lower": -10.5859375,
+            "effective_upper": 11.5078125,
+            "branch": "negative",
+            "channel": 1146
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -7.578125,
+            "map_max": 7.5078125,
+            "lower": -7.578125,
+            "upper": 7.5078125,
+            "feasible": true,
+            "effective_lower": -7.578125,
+            "effective_upper": 7.5078125,
+            "branch": "positive",
+            "channel": 103
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -6.58984375,
+            "map_max": 11.3359375,
+            "lower": -6.58984375,
+            "upper": 11.3359375,
+            "feasible": true,
+            "effective_lower": -6.58984375,
+            "effective_upper": 11.3359375,
+            "branch": "positive",
+            "channel": 153
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -11.625,
+            "map_max": 8.234375,
+            "lower": -11.625,
+            "upper": 8.234375,
+            "feasible": true,
+            "effective_lower": -11.625,
+            "effective_upper": 8.234375,
+            "branch": "positive",
+            "channel": 740
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -10.46875,
+            "map_max": 16.453125,
+            "lower": -10.46875,
+            "upper": 32.90625,
+            "feasible": true,
+            "effective_lower": -10.46875,
+            "effective_upper": 32.90625,
+            "branch": "positive",
+            "channel": 909
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -9.2578125,
+            "map_max": 8.765625,
+            "lower": -9.2578125,
+            "upper": 8.765625,
+            "feasible": true,
+            "effective_lower": -9.2578125,
+            "effective_upper": 8.765625,
+            "branch": "positive",
+            "channel": 995
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -10.96875,
+            "map_max": 12.2890625,
+            "lower": -10.96875,
+            "upper": 12.2890625,
+            "feasible": true,
+            "effective_lower": -10.96875,
+            "effective_upper": 12.2890625,
+            "branch": "positive",
+            "channel": 1146
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -8.5390625,
+            "map_max": 8.3984375,
+            "lower": -8.5390625,
+            "upper": 8.3984375,
+            "feasible": true,
+            "effective_lower": -8.5390625,
+            "effective_upper": 8.3984375,
+            "branch": "positive",
+            "channel": 1168
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -8.3125,
+            "map_max": 7.7578125,
+            "lower": -8.3125,
+            "upper": 7.7578125,
+            "feasible": true,
+            "effective_lower": -8.3125,
+            "effective_upper": 7.7578125,
+            "branch": "positive",
+            "channel": 1202
+          }
+        ],
+        "before_features": {
+          "103": -0.3854060173034668,
+          "512": -0.5253390669822693,
+          "1146": -0.5126199722290039,
+          "1392": 7.4765625,
+          "2663": -0.6308664083480835,
+          "2713": 0.5059536695480347,
+          "3300": -1.1003154516220093,
+          "3555": -0.40262317657470703,
+          "3706": 0.14902502298355103,
+          "3728": 0.08886125683784485,
+          "3762": -0.8908672332763672,
+          "4749": 16.453125
+        },
+        "after_features": {
+          "103": -0.4036104083061218,
+          "512": 0.21932244300842285,
+          "1146": 0.5619434118270874,
+          "1392": 14.9453125,
+          "2663": 0.12844398617744446,
+          "2713": 2.402954578399658,
+          "3300": -1.8883733749389648,
+          "3555": 0.18209338188171387,
+          "3706": 0.620652437210083,
+          "3728": 0.014590989798307419,
+          "3762": -0.0799015462398529,
+          "4749": 32.875
+        },
+        "tree_call": 15,
+        "reused_tree": false,
+        "timestep": 533.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@15",
+        "module": "up_blocks.1.attentions.2",
+        "call": 15,
+        "before": 1,
+        "after": 0,
+        "status": "reset_negative",
+        "trials": [],
+        "l2": 536.2180138811214,
+        "reset": true,
+        "reset_maps": [
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -3.806640625,
+            "map_max": 2.48828125,
+            "lower": -3.806640625,
+            "upper": 2.48828125,
+            "feasible": true,
+            "effective_lower": -3.806640625,
+            "effective_upper": 2.48828125,
+            "branch": "negative",
+            "channel": 547
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -4.2890625,
+            "map_max": 2.5546875,
+            "lower": -4.2890625,
+            "upper": 2.5546875,
+            "feasible": true,
+            "effective_lower": -4.2890625,
+            "effective_upper": 2.5546875,
+            "branch": "positive",
+            "channel": 0
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -2.873046875,
+            "map_max": 3.048828125,
+            "lower": -2.873046875,
+            "upper": 3.048828125,
+            "feasible": true,
+            "effective_lower": -2.873046875,
+            "effective_upper": 3.048828125,
+            "branch": "positive",
+            "channel": 6
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -3.513671875,
+            "map_max": 2.359375,
+            "lower": -3.513671875,
+            "upper": 2.359375,
+            "feasible": true,
+            "effective_lower": -3.513671875,
+            "effective_upper": 2.359375,
+            "branch": "positive",
+            "channel": 105
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -3.71484375,
+            "map_max": 3.220703125,
+            "lower": -3.71484375,
+            "upper": 6.44140625,
+            "feasible": true,
+            "effective_lower": -3.71484375,
+            "effective_upper": 6.44140625,
+            "branch": "positive",
+            "channel": 117
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -3.056640625,
+            "map_max": 4.2421875,
+            "lower": -3.056640625,
+            "upper": 4.2421875,
+            "feasible": true,
+            "effective_lower": -3.056640625,
+            "effective_upper": 4.2421875,
+            "branch": "positive",
+            "channel": 211
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -3.076171875,
+            "map_max": 5.19140625,
+            "lower": -3.076171875,
+            "upper": 10.3828125,
+            "feasible": true,
+            "effective_lower": -3.076171875,
+            "effective_upper": 10.3828125,
+            "branch": "positive",
+            "channel": 376
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -2.6015625,
+            "map_max": 2.734375,
+            "lower": -2.6015625,
+            "upper": 2.734375,
+            "feasible": true,
+            "effective_lower": -2.6015625,
+            "effective_upper": 2.734375,
+            "branch": "positive",
+            "channel": 475
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -2.638671875,
+            "map_max": 3.28515625,
+            "lower": -2.638671875,
+            "upper": 3.28515625,
+            "feasible": true,
+            "effective_lower": -2.638671875,
+            "effective_upper": 3.28515625,
+            "branch": "positive",
+            "channel": 485
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -3.8515625,
+            "map_max": 2.958984375,
+            "lower": -3.8515625,
+            "upper": 2.958984375,
+            "feasible": true,
+            "effective_lower": -3.8515625,
+            "effective_upper": 2.958984375,
+            "branch": "positive",
+            "channel": 547
+          }
+        ],
+        "before_features": {
+          "547": 0.003304913640022278,
+          "1280": -0.2909524440765381,
+          "1286": 0.45612993836402893,
+          "1385": -0.2367917001247406,
+          "1491": -0.3647284507751465,
+          "1755": 0.44573360681533813,
+          "1765": 0.043716125190258026,
+          "1827": 0.010735169053077698,
+          "2037": 3.220703125,
+          "2296": 5.19140625
+        },
+        "after_features": {
+          "547": -0.6152689456939697,
+          "1280": -0.9054610133171082,
+          "1286": 0.09635365009307861,
+          "1385": -0.6180003881454468,
+          "1491": 0.5701133012771606,
+          "1755": 0.058411791920661926,
+          "1765": 0.3474407196044922,
+          "1827": -0.49629807472229004,
+          "2037": 6.4375,
+          "2296": 10.3828125
+        },
+        "tree_call": 15,
+        "reused_tree": false,
+        "timestep": 533.0,
+        "shape": [
+          2,
+          640,
+          64,
+          64
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "conv_out:input@15",
+        "module": "conv_out:input",
+        "call": 15,
+        "before": 0,
+        "after": 0,
+        "status": "negative",
+        "trials": [],
+        "l2": 0.0,
+        "reset": false,
+        "reset_maps": [],
+        "before_features": {
+          "100": -0.17084383964538574,
+          "254": 0.046769171953201294,
+          "309": 0.05133100599050522,
+          "716": -0.22778169810771942,
+          "866": 0.0346064493060112,
+          "882": 0.025330154225230217,
+          "955": -0.03786376118659973
+        },
+        "after_features": {
+          "100": -0.17084383964538574,
+          "254": 0.046769171953201294,
+          "309": 0.05133100599050522,
+          "716": -0.22778169810771942,
+          "866": 0.0346064493060112,
+          "882": 0.025330154225230217,
+          "955": -0.03786376118659973
+        },
+        "tree_call": 15,
+        "reused_tree": false,
+        "timestep": 533.0,
+        "shape": [
+          2,
+          320,
+          128,
+          128
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "mid_block@25",
+        "module": "mid_block",
+        "call": 25,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 4964,
+            "branch": "positive",
+            "channel": 1124,
+            "statistic": "spatial_max",
+            "target": 14.59375,
+            "retry": 0,
+            "feasible": true,
+            "projection": "boundary",
+            "direction": -1,
+            "map_min": -11.9609375,
+            "map_max": 37.0625,
+            "actual": 14.59375,
+            "prediction": 1
+          },
+          {
+            "feature": 1965,
+            "branch": "negative",
+            "channel": 685,
+            "statistic": "spatial_max",
+            "target": 15.859375,
+            "retry": 0,
+            "feasible": true,
+            "projection": "boundary",
+            "direction": -1,
+            "map_min": -16.453125,
+            "map_max": 30.421875,
+            "actual": 15.859375,
+            "prediction": 0
+          }
+        ],
+        "l2": 2074.4464358388095,
+        "reset": true,
+        "reset_maps": [
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -15.1484375,
+            "map_max": 13.328125,
+            "lower": -15.1484375,
+            "upper": 13.328125,
+            "feasible": true,
+            "effective_lower": -15.1484375,
+            "effective_upper": 13.328125,
+            "branch": "negative",
+            "channel": 40
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -16.40625,
+            "map_max": 25.90625,
+            "lower": -16.40625,
+            "upper": 51.8125,
+            "feasible": true,
+            "effective_lower": -16.40625,
+            "effective_upper": 51.8125,
+            "branch": "negative",
+            "channel": 199
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -16.515625,
+            "map_max": 15.2265625,
+            "lower": -16.515625,
+            "upper": 30.453125,
+            "feasible": true,
+            "effective_lower": -16.515625,
+            "effective_upper": 30.453125,
+            "branch": "negative",
+            "channel": 685
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -18.4375,
+            "map_max": 11.7890625,
+            "lower": -18.4375,
+            "upper": 11.7890625,
+            "feasible": true,
+            "effective_lower": -18.4375,
+            "effective_upper": 11.7890625,
+            "branch": "negative",
+            "channel": 888
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -23.359375,
+            "map_max": 23.84375,
+            "lower": -23.359375,
+            "upper": 47.6875,
+            "feasible": true,
+            "effective_lower": -23.359375,
+            "effective_upper": 47.6875,
+            "branch": "positive",
+            "channel": 146
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -16.3125,
+            "map_max": 20.125,
+            "lower": -16.3125,
+            "upper": 40.25,
+            "feasible": true,
+            "effective_lower": -16.3125,
+            "effective_upper": 40.25,
+            "branch": "positive",
+            "channel": 217
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -14.90625,
+            "map_max": 16.984375,
+            "lower": -14.90625,
+            "upper": 16.984375,
+            "feasible": true,
+            "effective_lower": -14.90625,
+            "effective_upper": 16.984375,
+            "branch": "positive",
+            "channel": 239
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -20.9375,
+            "map_max": 21.71875,
+            "lower": -20.9375,
+            "upper": 43.4375,
+            "feasible": true,
+            "effective_lower": -20.9375,
+            "effective_upper": 43.4375,
+            "branch": "positive",
+            "channel": 474
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -14.2578125,
+            "map_max": 13.5703125,
+            "lower": -14.2578125,
+            "upper": 13.5703125,
+            "feasible": true,
+            "effective_lower": -14.2578125,
+            "effective_upper": 13.5703125,
+            "branch": "positive",
+            "channel": 972
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -14.421875,
+            "map_max": 13.234375,
+            "lower": -14.421875,
+            "upper": 13.234375,
+            "feasible": true,
+            "effective_lower": -14.421875,
+            "effective_upper": 13.234375,
+            "branch": "positive",
+            "channel": 1006
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -17.34375,
+            "map_max": 19.90625,
+            "lower": -17.34375,
+            "upper": 39.8125,
+            "feasible": true,
+            "effective_lower": -17.34375,
+            "effective_upper": 39.8125,
+            "branch": "positive",
+            "channel": 1082
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -11.9765625,
+            "map_max": 18.546875,
+            "lower": -11.9765625,
+            "upper": 37.09375,
+            "feasible": true,
+            "effective_lower": -11.9765625,
+            "effective_upper": 37.09375,
+            "branch": "positive",
+            "channel": 1124
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -19.09375,
+            "map_max": 17.796875,
+            "lower": -19.09375,
+            "upper": 17.796875,
+            "feasible": true,
+            "effective_lower": -19.09375,
+            "effective_upper": 17.796875,
+            "branch": "positive",
+            "channel": 1149
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -27.5625,
+            "map_max": 11.109375,
+            "lower": -27.5625,
+            "upper": 11.109375,
+            "feasible": true,
+            "effective_lower": -27.5625,
+            "effective_upper": 11.109375,
+            "branch": "positive",
+            "channel": 1194
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -16.03125,
+            "map_max": 13.9375,
+            "lower": -16.03125,
+            "upper": 13.9375,
+            "feasible": true,
+            "effective_lower": -16.03125,
+            "effective_upper": 13.9375,
+            "branch": "positive",
+            "channel": 1272
+          }
+        ],
+        "before_features": {
+          "40": -0.550255537033081,
+          "888": -1.5216667652130127,
+          "1479": 25.90625,
+          "1965": 15.2265625,
+          "2799": -0.07448756694793701,
+          "3532": -0.17789751291275024,
+          "3566": -0.09499084949493408,
+          "3709": -1.2633781433105469,
+          "3754": -2.772158145904541,
+          "3832": -0.6709164381027222,
+          "3986": 23.84375,
+          "4057": 20.125,
+          "4314": 21.71875,
+          "4922": 19.90625,
+          "4964": 18.546875
+        },
+        "after_features": {
+          "40": -0.6526085138320923,
+          "888": -2.965519905090332,
+          "1479": 51.8125,
+          "1965": 15.859375,
+          "2799": 0.8456960916519165,
+          "3532": -0.3427560329437256,
+          "3566": -0.8089466094970703,
+          "3709": -0.3184817433357239,
+          "3754": -8.871809959411621,
+          "3832": -1.1970205307006836,
+          "3986": 47.59375,
+          "4057": 40.125,
+          "4314": 43.4375,
+          "4922": 39.78125,
+          "4964": 37.0625
+        },
+        "tree_call": 25,
+        "reused_tree": false,
+        "timestep": 200.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@25",
+        "module": "up_blocks.0.attentions.2",
+        "call": 25,
+        "before": 1,
+        "after": 1,
+        "status": "no_feasible_negative_found",
+        "trials": [
+          {
+            "feature": 103,
+            "branch": "negative",
+            "channel": 103,
+            "statistic": "spatial_mean",
+            "target": -0.43701171875,
+            "retry": 0,
+            "feasible": true,
+            "projection": "boundary",
+            "direction": 1,
+            "map_min": -9.0078125,
+            "map_max": 7.80078125,
+            "actual": -0.4364393949508667,
+            "prediction": 1
+          },
+          {
+            "feature": 3225,
+            "branch": "positive",
+            "channel": 665,
+            "statistic": "spatial_mean",
+            "target": -0.439453125,
+            "retry": 0,
+            "feasible": true,
+            "projection": "boundary",
+            "direction": 1,
+            "map_min": -12.3359375,
+            "map_max": 10.0390625,
+            "actual": -0.4393606185913086,
+            "prediction": 1
+          },
+          {
+            "feature": 817,
+            "branch": "negative",
+            "channel": 817,
+            "statistic": "spatial_mean",
+            "target": 0.515625,
+            "retry": 0,
+            "feasible": true,
+            "projection": "boundary",
+            "direction": 1,
+            "map_min": -10.125,
+            "map_max": 5.90625,
+            "actual": 0.5153226852416992,
+            "prediction": 1
+          },
+          {
+            "feature": 2189,
+            "branch": "negative",
+            "channel": 909,
+            "statistic": "spatial_max",
+            "target": 11.96875,
+            "retry": 0,
+            "feasible": true,
+            "projection": "boundary",
+            "direction": -1,
+            "map_min": -11.140625,
+            "map_max": 38.40625,
+            "actual": 11.96875,
+            "prediction": 1
+          }
+        ],
+        "l2": 0.0,
+        "reset": true,
+        "reset_maps": [
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -9.015625,
+            "map_max": 7.85546875,
+            "lower": -9.015625,
+            "upper": 7.85546875,
+            "feasible": true,
+            "effective_lower": -9.015625,
+            "effective_upper": 7.85546875,
+            "branch": "negative",
+            "channel": 103
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -8.0859375,
+            "map_max": 13.828125,
+            "lower": -8.0859375,
+            "upper": 13.828125,
+            "feasible": true,
+            "effective_lower": -8.0859375,
+            "effective_upper": 13.828125,
+            "branch": "negative",
+            "channel": 686
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -10.125,
+            "map_max": 5.9375,
+            "lower": -10.125,
+            "upper": 5.9375,
+            "feasible": true,
+            "effective_lower": -10.125,
+            "effective_upper": 5.9375,
+            "branch": "negative",
+            "channel": 817
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -10.734375,
+            "map_max": 16.375,
+            "lower": -10.734375,
+            "upper": 16.375,
+            "feasible": true,
+            "effective_lower": -10.734375,
+            "effective_upper": 16.375,
+            "branch": "negative",
+            "channel": 874
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -11.1484375,
+            "map_max": 19.21875,
+            "lower": -11.1484375,
+            "upper": 38.4375,
+            "feasible": true,
+            "effective_lower": -11.1484375,
+            "effective_upper": 38.4375,
+            "branch": "negative",
+            "channel": 909
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -10.703125,
+            "map_max": 9.1875,
+            "lower": -10.703125,
+            "upper": 9.1875,
+            "feasible": true,
+            "effective_lower": -10.703125,
+            "effective_upper": 9.1875,
+            "branch": "negative",
+            "channel": 921
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -8.90625,
+            "map_max": 10.65625,
+            "lower": -8.90625,
+            "upper": 10.65625,
+            "feasible": true,
+            "effective_lower": -8.90625,
+            "effective_upper": 10.65625,
+            "branch": "positive",
+            "channel": 277
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -9.015625,
+            "map_max": 10.9375,
+            "lower": -9.015625,
+            "upper": 10.9375,
+            "feasible": true,
+            "effective_lower": -9.015625,
+            "effective_upper": 10.9375,
+            "branch": "positive",
+            "channel": 512
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -12.3515625,
+            "map_max": 10.0625,
+            "lower": -12.3515625,
+            "upper": 10.0625,
+            "feasible": true,
+            "effective_lower": -12.3515625,
+            "effective_upper": 10.0625,
+            "branch": "positive",
+            "channel": 665
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -11.8125,
+            "map_max": 8.390625,
+            "lower": -11.8125,
+            "upper": 8.390625,
+            "feasible": true,
+            "effective_lower": -11.8125,
+            "effective_upper": 8.390625,
+            "branch": "positive",
+            "channel": 740
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -17.609375,
+            "map_max": 24.53125,
+            "lower": -17.609375,
+            "upper": 49.0625,
+            "feasible": true,
+            "effective_lower": -17.609375,
+            "effective_upper": 49.0625,
+            "branch": "positive",
+            "channel": 1139
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -9.375,
+            "map_max": 15.2421875,
+            "lower": -9.375,
+            "upper": 30.484375,
+            "feasible": true,
+            "effective_lower": -9.375,
+            "effective_upper": 30.484375,
+            "branch": "positive",
+            "channel": 1179
+          }
+        ],
+        "before_features": {
+          "103": -0.6365253925323486,
+          "686": 0.6586889624595642,
+          "817": -0.8684370517730713,
+          "874": -0.5064780712127686,
+          "921": -0.3964354395866394,
+          "2189": 19.21875,
+          "2837": -0.04196739196777344,
+          "3072": -0.005709946155548096,
+          "3225": -0.7770835161209106,
+          "3300": -0.6597570180892944,
+          "4979": 24.53125,
+          "5019": 15.2421875
+        },
+        "after_features": {
+          "103": -0.6365253925323486,
+          "686": 0.6586889624595642,
+          "817": -0.8684370517730713,
+          "874": -0.5064780712127686,
+          "921": -0.3964354395866394,
+          "2189": 19.21875,
+          "2837": -0.04196739196777344,
+          "3072": -0.005709946155548096,
+          "3225": -0.7770835161209106,
+          "3300": -0.6597570180892944,
+          "4979": 24.53125,
+          "5019": 15.2421875
+        },
+        "tree_call": 25,
+        "reused_tree": false,
+        "timestep": 200.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@25",
+        "module": "up_blocks.1.attentions.2",
+        "call": 25,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 830,
+            "branch": "negative",
+            "channel": 190,
+            "statistic": "spatial_max",
+            "target": 11.4765625,
+            "retry": 0,
+            "feasible": true,
+            "projection": "boundary",
+            "direction": -1,
+            "map_min": -9.84375,
+            "map_max": 24.84375,
+            "actual": 11.4765625,
+            "prediction": 0
+          }
+        ],
+        "l2": 963.567325286792,
+        "reset": true,
+        "reset_maps": [
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -2.65625,
+            "map_max": 4.1640625,
+            "lower": -2.65625,
+            "upper": 8.328125,
+            "feasible": true,
+            "effective_lower": -2.65625,
+            "effective_upper": 8.328125,
+            "branch": "negative",
+            "channel": 153
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -9.8515625,
+            "map_max": 12.4296875,
+            "lower": -9.8515625,
+            "upper": 24.859375,
+            "feasible": true,
+            "effective_lower": -9.8515625,
+            "effective_upper": 24.859375,
+            "branch": "negative",
+            "channel": 190
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -3.185546875,
+            "map_max": 3.806640625,
+            "lower": -3.185546875,
+            "upper": 3.806640625,
+            "feasible": true,
+            "effective_lower": -3.185546875,
+            "effective_upper": 3.806640625,
+            "branch": "negative",
+            "channel": 275
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -4.01171875,
+            "map_max": 5.7421875,
+            "lower": -4.01171875,
+            "upper": 11.484375,
+            "feasible": true,
+            "effective_lower": -4.01171875,
+            "effective_upper": 11.484375,
+            "branch": "negative",
+            "channel": 376
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -4.08203125,
+            "map_max": 4.92578125,
+            "lower": -4.08203125,
+            "upper": 4.92578125,
+            "feasible": true,
+            "effective_lower": -4.08203125,
+            "effective_upper": 4.92578125,
+            "branch": "negative",
+            "channel": 439
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -4.234375,
+            "map_max": 2.525390625,
+            "lower": -4.234375,
+            "upper": 2.525390625,
+            "feasible": true,
+            "effective_lower": -4.234375,
+            "effective_upper": 2.525390625,
+            "branch": "positive",
+            "channel": 124
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -2.494140625,
+            "map_max": 4.3515625,
+            "lower": -2.494140625,
+            "upper": 8.703125,
+            "feasible": true,
+            "effective_lower": -2.494140625,
+            "effective_upper": 8.703125,
+            "branch": "positive",
+            "channel": 153
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -4.109375,
+            "map_max": 5.9453125,
+            "lower": -4.109375,
+            "upper": 11.890625,
+            "feasible": true,
+            "effective_lower": -4.109375,
+            "effective_upper": 11.890625,
+            "branch": "positive",
+            "channel": 376
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -4.15625,
+            "map_max": 4.8203125,
+            "lower": -4.15625,
+            "upper": 4.8203125,
+            "feasible": true,
+            "effective_lower": -4.15625,
+            "effective_upper": 4.8203125,
+            "branch": "positive",
+            "channel": 439
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -2.763671875,
+            "map_max": 3.265625,
+            "lower": -2.763671875,
+            "upper": 3.265625,
+            "feasible": true,
+            "effective_lower": -2.763671875,
+            "effective_upper": 3.265625,
+            "branch": "positive",
+            "channel": 500
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -5.57421875,
+            "map_max": 8.046875,
+            "lower": -5.57421875,
+            "upper": 8.046875,
+            "feasible": true,
+            "effective_lower": -5.57421875,
+            "effective_upper": 8.046875,
+            "branch": "positive",
+            "channel": 508
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -4.5390625,
+            "map_max": 4.80859375,
+            "lower": -4.5390625,
+            "upper": 4.80859375,
+            "feasible": true,
+            "effective_lower": -4.5390625,
+            "effective_upper": 4.80859375,
+            "branch": "positive",
+            "channel": 547
+          }
+        ],
+        "before_features": {
+          "275": 0.26084083318710327,
+          "439": 0.07697440683841705,
+          "793": 4.1640625,
+          "830": 12.4296875,
+          "1016": 5.7421875,
+          "1404": -0.19981595873832703,
+          "1719": 0.021784741431474686,
+          "1780": -0.13929401338100433,
+          "1788": 0.4300629198551178,
+          "1827": 0.3317265212535858,
+          "2073": 4.3515625,
+          "2296": 5.9453125
+        },
+        "after_features": {
+          "275": 0.28982752561569214,
+          "439": 0.41184163093566895,
+          "793": 8.328125,
+          "830": 11.4765625,
+          "1016": 11.484375,
+          "1404": -0.854900598526001,
+          "1719": 0.3360137343406677,
+          "1780": 0.25667163729667664,
+          "1788": 1.1126527786254883,
+          "1827": 0.17232683300971985,
+          "2073": 8.6953125,
+          "2296": 11.890625
+        },
+        "tree_call": 25,
+        "reused_tree": false,
+        "timestep": 200.0,
+        "shape": [
+          2,
+          640,
+          64,
+          64
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "conv_out:input@25",
+        "module": "conv_out:input",
+        "call": 25,
+        "before": 0,
+        "after": 0,
+        "status": "negative",
+        "trials": [],
+        "l2": 0.0,
+        "reset": false,
+        "reset_maps": [],
+        "before_features": {
+          "114": 0.031250517815351486,
+          "226": 0.07338942587375641,
+          "309": 0.027060382068157196,
+          "315": -0.006926205940544605,
+          "747": 0.003574975300580263
+        },
+        "after_features": {
+          "114": 0.031250517815351486,
+          "226": 0.07338942587375641,
+          "309": 0.027060382068157196,
+          "315": -0.006926205940544605,
+          "747": 0.003574975300580263
+        },
+        "tree_call": 25,
+        "reused_tree": false,
+        "timestep": 200.0,
+        "shape": [
+          2,
+          320,
+          128,
+          128
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "mid_block@30",
+        "module": "mid_block",
+        "call": 30,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 4021,
+            "branch": "positive",
+            "channel": 181,
+            "statistic": "spatial_max",
+            "target": 28.84375,
+            "retry": 0,
+            "feasible": true,
+            "projection": "boundary",
+            "direction": -1,
+            "map_min": -31.234375,
+            "map_max": 92.5625,
+            "actual": 28.84375,
+            "prediction": 0
+          }
+        ],
+        "l2": 2449.903806537547,
+        "reset": true,
+        "reset_maps": [
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -17.25,
+            "map_max": 16.453125,
+            "lower": -17.25,
+            "upper": 16.453125,
+            "feasible": true,
+            "effective_lower": -17.25,
+            "effective_upper": 16.453125,
+            "branch": "negative",
+            "channel": 40
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -25.34375,
+            "map_max": 23.0625,
+            "lower": -25.34375,
+            "upper": 46.125,
+            "feasible": true,
+            "effective_lower": -25.34375,
+            "effective_upper": 46.125,
+            "branch": "negative",
+            "channel": 146
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -17.609375,
+            "map_max": 23.890625,
+            "lower": -17.609375,
+            "upper": 47.78125,
+            "feasible": true,
+            "effective_lower": -17.609375,
+            "effective_upper": 47.78125,
+            "branch": "negative",
+            "channel": 199
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -19.828125,
+            "map_max": 21.0,
+            "lower": -19.828125,
+            "upper": 42.0,
+            "feasible": true,
+            "effective_lower": -19.828125,
+            "effective_upper": 42.0,
+            "branch": "negative",
+            "channel": 474
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -16.828125,
+            "map_max": 13.1171875,
+            "lower": -16.828125,
+            "upper": 13.1171875,
+            "feasible": true,
+            "effective_lower": -16.828125,
+            "effective_upper": 13.1171875,
+            "branch": "negative",
+            "channel": 888
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -16.671875,
+            "map_max": 18.4375,
+            "lower": -16.671875,
+            "upper": 36.875,
+            "feasible": true,
+            "effective_lower": -16.671875,
+            "effective_upper": 36.875,
+            "branch": "negative",
+            "channel": 1124
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -16.234375,
+            "map_max": 13.65625,
+            "lower": -16.234375,
+            "upper": 13.65625,
+            "feasible": true,
+            "effective_lower": -16.234375,
+            "effective_upper": 13.65625,
+            "branch": "negative",
+            "channel": 1272
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -25.296875,
+            "map_max": 22.9375,
+            "lower": -25.296875,
+            "upper": 45.875,
+            "feasible": true,
+            "effective_lower": -25.296875,
+            "effective_upper": 45.875,
+            "branch": "positive",
+            "channel": 146
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -31.40625,
+            "map_max": 46.3125,
+            "lower": -31.40625,
+            "upper": 92.625,
+            "feasible": true,
+            "effective_lower": -31.40625,
+            "effective_upper": 92.625,
+            "branch": "positive",
+            "channel": 181
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -14.0390625,
+            "map_max": 18.34375,
+            "lower": -14.0390625,
+            "upper": 36.6875,
+            "feasible": true,
+            "effective_lower": -14.0390625,
+            "effective_upper": 36.6875,
+            "branch": "positive",
+            "channel": 217
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -18.78125,
+            "map_max": 21.9375,
+            "lower": -18.78125,
+            "upper": 43.875,
+            "feasible": true,
+            "effective_lower": -18.78125,
+            "effective_upper": 43.875,
+            "branch": "positive",
+            "channel": 251
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -19.015625,
+            "map_max": 11.359375,
+            "lower": -19.015625,
+            "upper": 11.359375,
+            "feasible": true,
+            "effective_lower": -19.015625,
+            "effective_upper": 11.359375,
+            "branch": "positive",
+            "channel": 884
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -16.546875,
+            "map_max": 13.6875,
+            "lower": -16.546875,
+            "upper": 13.6875,
+            "feasible": true,
+            "effective_lower": -16.546875,
+            "effective_upper": 13.6875,
+            "branch": "positive",
+            "channel": 888
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -15.4921875,
+            "map_max": 23.640625,
+            "lower": -15.4921875,
+            "upper": 47.28125,
+            "feasible": true,
+            "effective_lower": -15.4921875,
+            "effective_upper": 47.28125,
+            "branch": "positive",
+            "channel": 971
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -16.609375,
+            "map_max": 20.484375,
+            "lower": -16.609375,
+            "upper": 40.96875,
+            "feasible": true,
+            "effective_lower": -16.609375,
+            "effective_upper": 40.96875,
+            "branch": "positive",
+            "channel": 1082
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -17.265625,
+            "map_max": 15.578125,
+            "lower": -17.265625,
+            "upper": 15.578125,
+            "feasible": true,
+            "effective_lower": -17.265625,
+            "effective_upper": 15.578125,
+            "branch": "positive",
+            "channel": 1149
+          }
+        ],
+        "before_features": {
+          "40": -0.6367102861404419,
+          "888": -1.6151667833328247,
+          "1272": -0.22989821434020996,
+          "1426": 23.0625,
+          "1479": 23.890625,
+          "1754": 21.0,
+          "2404": 18.4375,
+          "3444": -3.122636318206787,
+          "3448": -1.6659619808197021,
+          "3709": -0.6423248052597046,
+          "3986": 22.9375,
+          "4021": 46.3125,
+          "4057": 18.34375,
+          "4091": 21.9375,
+          "4811": 23.640625,
+          "4922": 20.484375
+        },
+        "after_features": {
+          "40": -0.8029880523681641,
+          "888": -2.01495623588562,
+          "1272": -1.0925517082214355,
+          "1426": 46.0625,
+          "1479": 47.78125,
+          "1754": 41.90625,
+          "2404": 36.875,
+          "3444": -3.871407985687256,
+          "3448": -1.9730409383773804,
+          "3709": -0.7034488916397095,
+          "3986": 45.84375,
+          "4021": 28.84375,
+          "4057": 36.65625,
+          "4091": 43.84375,
+          "4811": 47.28125,
+          "4922": 40.875
+        },
+        "tree_call": 30,
+        "reused_tree": false,
+        "timestep": 33.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@30",
+        "module": "up_blocks.0.attentions.2",
+        "call": 30,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 1262,
+            "branch": "negative",
+            "channel": 1262,
+            "statistic": "spatial_mean",
+            "target": -0.12261962890625,
+            "retry": 0,
+            "feasible": true,
+            "projection": "boundary",
+            "direction": 1,
+            "map_min": -13.9765625,
+            "map_max": 6.05859375,
+            "actual": -0.12312889099121094,
+            "prediction": 0
+          }
+        ],
+        "l2": 1503.639561723971,
+        "reset": true,
+        "reset_maps": [
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -7.62890625,
+            "map_max": 8.625,
+            "lower": -7.62890625,
+            "upper": 8.625,
+            "feasible": true,
+            "effective_lower": -7.62890625,
+            "effective_upper": 8.625,
+            "branch": "negative",
+            "channel": 286
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -9.4296875,
+            "map_max": 7.484375,
+            "lower": -9.4296875,
+            "upper": 7.484375,
+            "feasible": true,
+            "effective_lower": -9.4296875,
+            "effective_upper": 7.484375,
+            "branch": "negative",
+            "channel": 345
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -11.078125,
+            "map_max": 8.6640625,
+            "lower": -11.078125,
+            "upper": 8.6640625,
+            "feasible": true,
+            "effective_lower": -11.078125,
+            "effective_upper": 8.6640625,
+            "branch": "negative",
+            "channel": 542
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -7.109375,
+            "map_max": 10.421875,
+            "lower": -7.109375,
+            "upper": 10.421875,
+            "feasible": true,
+            "effective_lower": -7.109375,
+            "effective_upper": 10.421875,
+            "branch": "negative",
+            "channel": 686
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -8.4921875,
+            "map_max": 6.515625,
+            "lower": -8.4921875,
+            "upper": 6.515625,
+            "feasible": true,
+            "effective_lower": -8.4921875,
+            "effective_upper": 6.515625,
+            "branch": "negative",
+            "channel": 817
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -13.9921875,
+            "map_max": 6.0625,
+            "lower": -13.9921875,
+            "upper": 6.0625,
+            "feasible": true,
+            "effective_lower": -13.9921875,
+            "effective_upper": 6.0625,
+            "branch": "negative",
+            "channel": 1262
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -7.2734375,
+            "map_max": 11.359375,
+            "lower": -7.2734375,
+            "upper": 22.71875,
+            "feasible": true,
+            "effective_lower": -7.2734375,
+            "effective_upper": 22.71875,
+            "branch": "positive",
+            "channel": 153
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -12.1875,
+            "map_max": 8.421875,
+            "lower": -12.1875,
+            "upper": 8.421875,
+            "feasible": true,
+            "effective_lower": -12.1875,
+            "effective_upper": 8.421875,
+            "branch": "positive",
+            "channel": 205
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -12.265625,
+            "map_max": 21.84375,
+            "lower": -12.265625,
+            "upper": 43.6875,
+            "feasible": true,
+            "effective_lower": -12.265625,
+            "effective_upper": 43.6875,
+            "branch": "positive",
+            "channel": 307
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -7.11328125,
+            "map_max": 9.28125,
+            "lower": -7.11328125,
+            "upper": 18.5625,
+            "feasible": true,
+            "effective_lower": -7.11328125,
+            "effective_upper": 18.5625,
+            "branch": "positive",
+            "channel": 336
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -8.296875,
+            "map_max": 10.71875,
+            "lower": -8.296875,
+            "upper": 10.71875,
+            "feasible": true,
+            "effective_lower": -8.296875,
+            "effective_upper": 10.71875,
+            "branch": "positive",
+            "channel": 512
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -9.796875,
+            "map_max": 11.859375,
+            "lower": -9.796875,
+            "upper": 11.859375,
+            "feasible": true,
+            "effective_lower": -9.796875,
+            "effective_upper": 11.859375,
+            "branch": "positive",
+            "channel": 704
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -15.78125,
+            "map_max": 10.703125,
+            "lower": -15.78125,
+            "upper": 10.703125,
+            "feasible": true,
+            "effective_lower": -15.78125,
+            "effective_upper": 10.703125,
+            "branch": "positive",
+            "channel": 860
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -22.46875,
+            "map_max": 29.984375,
+            "lower": -22.46875,
+            "upper": 59.96875,
+            "feasible": true,
+            "effective_lower": -22.46875,
+            "effective_upper": 59.96875,
+            "branch": "positive",
+            "channel": 980
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -8.84375,
+            "map_max": 12.8984375,
+            "lower": -8.84375,
+            "upper": 25.796875,
+            "feasible": true,
+            "effective_lower": -8.84375,
+            "effective_upper": 25.796875,
+            "branch": "positive",
+            "channel": 1179
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -14.71875,
+            "map_max": 5.99609375,
+            "lower": -14.71875,
+            "upper": 5.99609375,
+            "feasible": true,
+            "effective_lower": -14.71875,
+            "effective_upper": 5.99609375,
+            "branch": "positive",
+            "channel": 1262
+          }
+        ],
+        "before_features": {
+          "286": -0.11842629313468933,
+          "345": -0.5296206474304199,
+          "542": -0.6130787134170532,
+          "686": 0.5544411540031433,
+          "817": -0.7401549816131592,
+          "1262": -1.1448163986206055,
+          "2765": -0.14559000730514526,
+          "3072": 0.46340683102607727,
+          "3264": -1.1794934272766113,
+          "3420": -0.019719362258911133,
+          "3822": -1.0084614753723145,
+          "3993": 11.359375,
+          "4147": 21.84375,
+          "4176": 9.28125,
+          "4820": 29.984375,
+          "5019": 12.8984375
+        },
+        "after_features": {
+          "286": 0.6024209260940552,
+          "345": -0.9148674011230469,
+          "542": -1.35905122756958,
+          "686": 1.3693145513534546,
+          "817": -0.8090202808380127,
+          "1262": -0.12312889099121094,
+          "2765": -1.808311104774475,
+          "3072": 1.3870826959609985,
+          "3264": 1.0702457427978516,
+          "3420": -2.426784038543701,
+          "3822": -4.087575912475586,
+          "3993": 22.671875,
+          "4147": 43.625,
+          "4176": 18.5,
+          "4820": 59.78125,
+          "5019": 25.78125
+        },
+        "tree_call": 30,
+        "reused_tree": false,
+        "timestep": 33.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@30",
+        "module": "up_blocks.1.attentions.2",
+        "call": 30,
+        "before": 1,
+        "after": 0,
+        "status": "reset_negative",
+        "trials": [],
+        "l2": 842.2619483422068,
+        "reset": true,
+        "reset_maps": [
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -4.16796875,
+            "map_max": 2.59765625,
+            "lower": -4.16796875,
+            "upper": 2.59765625,
+            "feasible": true,
+            "effective_lower": -4.16796875,
+            "effective_upper": 2.59765625,
+            "branch": "negative",
+            "channel": 188
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -3.8359375,
+            "map_max": 5.3671875,
+            "lower": -3.8359375,
+            "upper": 10.734375,
+            "feasible": true,
+            "effective_lower": -3.8359375,
+            "effective_upper": 10.734375,
+            "branch": "negative",
+            "channel": 376
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -4.7265625,
+            "map_max": 2.66015625,
+            "lower": -4.7265625,
+            "upper": 2.66015625,
+            "feasible": true,
+            "effective_lower": -4.7265625,
+            "effective_upper": 2.66015625,
+            "branch": "negative",
+            "channel": 492
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -5.73828125,
+            "map_max": 5.2890625,
+            "lower": -5.73828125,
+            "upper": 5.2890625,
+            "feasible": true,
+            "effective_lower": -5.73828125,
+            "effective_upper": 5.2890625,
+            "branch": "negative",
+            "channel": 508
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -2.203125,
+            "map_max": 3.2109375,
+            "lower": -2.203125,
+            "upper": 3.2109375,
+            "feasible": true,
+            "effective_lower": -2.203125,
+            "effective_upper": 3.2109375,
+            "branch": "negative",
+            "channel": 509
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -2.4921875,
+            "map_max": 3.51171875,
+            "lower": -2.4921875,
+            "upper": 3.51171875,
+            "feasible": true,
+            "effective_lower": -2.4921875,
+            "effective_upper": 3.51171875,
+            "branch": "negative",
+            "channel": 580
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -2.8046875,
+            "map_max": 3.552734375,
+            "lower": -2.8046875,
+            "upper": 7.10546875,
+            "feasible": true,
+            "effective_lower": -2.8046875,
+            "effective_upper": 7.10546875,
+            "branch": "negative",
+            "channel": 632
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -3.708984375,
+            "map_max": 2.919921875,
+            "lower": -3.708984375,
+            "upper": 2.919921875,
+            "feasible": true,
+            "effective_lower": -3.708984375,
+            "effective_upper": 2.919921875,
+            "branch": "negative",
+            "channel": 637
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -2.705078125,
+            "map_max": 4.03125,
+            "lower": -2.705078125,
+            "upper": 8.0625,
+            "feasible": true,
+            "effective_lower": -2.705078125,
+            "effective_upper": 8.0625,
+            "branch": "positive",
+            "channel": 153
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -2.59375,
+            "map_max": 2.642578125,
+            "lower": -2.59375,
+            "upper": 5.28515625,
+            "feasible": true,
+            "effective_lower": -2.59375,
+            "effective_upper": 5.28515625,
+            "branch": "positive",
+            "channel": 278
+          },
+          {
+            "statistics": [
+              "spatial_max"
+            ],
+            "map_min": -3.65625,
+            "map_max": 5.49609375,
+            "lower": -3.65625,
+            "upper": 10.9921875,
+            "feasible": true,
+            "effective_lower": -3.65625,
+            "effective_upper": 10.9921875,
+            "branch": "positive",
+            "channel": 376
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -2.998046875,
+            "map_max": 3.607421875,
+            "lower": -2.998046875,
+            "upper": 3.607421875,
+            "feasible": true,
+            "effective_lower": -2.998046875,
+            "effective_upper": 3.607421875,
+            "branch": "positive",
+            "channel": 390
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -3.603515625,
+            "map_max": 3.8359375,
+            "lower": -3.603515625,
+            "upper": 3.8359375,
+            "feasible": true,
+            "effective_lower": -3.603515625,
+            "effective_upper": 3.8359375,
+            "branch": "positive",
+            "channel": 413
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -3.8984375,
+            "map_max": 2.56640625,
+            "lower": -3.8984375,
+            "upper": 2.56640625,
+            "feasible": true,
+            "effective_lower": -3.8984375,
+            "effective_upper": 2.56640625,
+            "branch": "positive",
+            "channel": 420
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -5.3203125,
+            "map_max": 5.3125,
+            "lower": -5.3203125,
+            "upper": 5.3125,
+            "feasible": true,
+            "effective_lower": -5.3203125,
+            "effective_upper": 5.3125,
+            "branch": "positive",
+            "channel": 508
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -2.47265625,
+            "map_max": 3.525390625,
+            "lower": -2.47265625,
+            "upper": 3.525390625,
+            "feasible": true,
+            "effective_lower": -2.47265625,
+            "effective_upper": 3.525390625,
+            "branch": "positive",
+            "channel": 580
+          },
+          {
+            "statistics": [
+              "spatial_mean"
+            ],
+            "map_min": -3.53515625,
+            "map_max": 3.171875,
+            "lower": -3.53515625,
+            "upper": 3.171875,
+            "feasible": true,
+            "effective_lower": -3.53515625,
+            "effective_upper": 3.171875,
+            "branch": "positive",
+            "channel": 599
+          }
+        ],
+        "before_features": {
+          "188": -0.12616607546806335,
+          "492": -0.24637985229492188,
+          "508": -0.3478460907936096,
+          "509": 0.2220008671283722,
+          "580": 0.18146631121635437,
+          "637": -0.3796016573905945,
+          "1016": 5.3671875,
+          "1272": 3.552734375,
+          "1670": -0.15653866529464722,
+          "1693": -0.2594812512397766,
+          "1700": 0.07018473744392395,
+          "1788": -0.20274436473846436,
+          "1860": 0.22328291833400726,
+          "1879": -0.16651345789432526,
+          "2073": 4.03125,
+          "2198": 2.642578125,
+          "2296": 5.49609375
+        },
+        "after_features": {
+          "188": -0.8034296631813049,
+          "492": -0.9641981720924377,
+          "508": -0.2289285510778427,
+          "509": 0.511937141418457,
+          "580": 0.5418426990509033,
+          "637": -0.40357667207717896,
+          "1016": 10.734375,
+          "1272": 7.10546875,
+          "1670": 0.3079836964607239,
+          "1693": 0.12326736748218536,
+          "1700": -0.6852965950965881,
+          "1788": -0.043667662888765335,
+          "1860": 0.5602080821990967,
+          "1879": -0.2082434594631195,
+          "2073": 8.0625,
+          "2198": 5.28515625,
+          "2296": 10.9921875
+        },
+        "tree_call": 30,
+        "reused_tree": false,
+        "timestep": 33.0,
+        "shape": [
+          2,
+          640,
+          64,
+          64
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "conv_out:input@30",
+        "module": "conv_out:input",
+        "call": 30,
+        "before": 0,
+        "after": 0,
+        "status": "negative",
+        "trials": [],
+        "l2": 0.0,
+        "reset": false,
+        "reset_maps": [],
+        "before_features": {
+          "741": 0.03592042624950409,
+          "949": 0.05601201951503754,
+          "1023": 1.1591796875
+        },
+        "after_features": {
+          "741": 0.03592042624950409,
+          "949": 0.05601201951503754,
+          "1023": 1.1591796875
+        },
+        "tree_call": 30,
+        "reused_tree": false,
+        "timestep": 33.0,
+        "shape": [
+          2,
+          320,
+          128,
+          128
+        ],
+        "dtype": "torch.float16"
+      }
+    ],
+    "summary": {
+      "observations": 16,
+      "detections": 11,
+      "changed": 10,
+      "remaining_positive": 1
+    }
+  },
+  "image": "outputs\\neurologic-sdxl\\advanced\\20261126-144618_c3e2cdc6_intervene_butterfly_seed12345.png"
+}

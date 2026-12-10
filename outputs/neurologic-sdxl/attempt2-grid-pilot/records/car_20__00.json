@@ -1,0 +1,306 @@
+{
+  "fingerprint": "19c8fbb890a40ec4109447ef12971ee0b35d2ec576a0bd9e3ab75298ad4a4da1",
+  "sample": {
+    "sample_id": "car_20__00",
+    "prompt_id": "car_20",
+    "category": "car",
+    "family": "car_20_car_parked_beside_a_wooden_chair_tree_in",
+    "split": "train",
+    "test_only_prompt": false,
+    "custom": "car, parked beside a wooden chair, tree in the background,",
+    "seed": 365715052,
+    "image": "images/car_20__00.png",
+    "activation": "intermediate/activations/car_20__00.npz",
+    "features": "intermediate/features/car_20__00.npy",
+    "validation_only_prompt": false,
+    "test_group": null,
+    "target_concept": null
+  },
+  "call_index": 29,
+  "unet_call_count": 30,
+  "timestep": 33.0,
+  "timesteps": [
+    999.0,
+    966.0,
+    932.0,
+    899.0,
+    866.0,
+    832.0,
+    799.0,
+    766.0,
+    733.0,
+    699.0,
+    666.0,
+    633.0,
+    599.0,
+    566.0,
+    533.0,
+    499.0,
+    466.0,
+    433.0,
+    400.0,
+    366.0,
+    333.0,
+    300.0,
+    266.0,
+    233.0,
+    200.0,
+    166.0,
+    133.0,
+    100.0,
+    67.0,
+    33.0
+  ],
+  "feature_count": 56320,
+  "capture_mode": "grid",
+  "observations": [
+    {
+      "key": "loop_05__mid_block",
+      "module": "mid_block",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__conv_out_input",
+      "module": "conv_out:input",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__mid_block",
+      "module": "mid_block",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__conv_out_input",
+      "module": "conv_out:input",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__mid_block",
+      "module": "mid_block",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__conv_out_input",
+      "module": "conv_out:input",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__mid_block",
+      "module": "mid_block",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__conv_out_input",
+      "module": "conv_out:input",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    }
+  ],
+  "elapsed_seconds": 29.796999999991385,
+  "peak_cuda_allocated_bytes": 4644072448,
+  "peak_cuda_reserved_bytes": 5379194880,
+  "sha256": {
+    "image": "d05770d73bb6c9bdc6dd2be4cc2378aa988ea4b8a9944914298939a570211929",
+    "activation": "3f712386693e86e10c0056cd5a560c4a58a922a1744551ad77d894a5c9ca95e6",
+    "features": "3f9fd77b998fe2335d30b0dd85c597fbbcc4f92766357594bd58c6b8aaaea81a"
+  }
+}

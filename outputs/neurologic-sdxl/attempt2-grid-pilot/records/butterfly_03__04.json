@@ -1,0 +1,306 @@
+{
+  "fingerprint": "19c8fbb890a40ec4109447ef12971ee0b35d2ec576a0bd9e3ab75298ad4a4da1",
+  "sample": {
+    "sample_id": "butterfly_03__04",
+    "prompt_id": "butterfly_03",
+    "category": "butterfly",
+    "family": "butterfly_03_butterfly_on_desk",
+    "split": "validation",
+    "test_only_prompt": false,
+    "custom": "butterfly, on desk,",
+    "seed": 204907623,
+    "image": "images/butterfly_03__04.png",
+    "activation": "intermediate/activations/butterfly_03__04.npz",
+    "features": "intermediate/features/butterfly_03__04.npy",
+    "validation_only_prompt": false,
+    "test_group": null,
+    "target_concept": null
+  },
+  "call_index": 29,
+  "unet_call_count": 30,
+  "timestep": 33.0,
+  "timesteps": [
+    999.0,
+    966.0,
+    932.0,
+    899.0,
+    866.0,
+    832.0,
+    799.0,
+    766.0,
+    733.0,
+    699.0,
+    666.0,
+    633.0,
+    599.0,
+    566.0,
+    533.0,
+    499.0,
+    466.0,
+    433.0,
+    400.0,
+    366.0,
+    333.0,
+    300.0,
+    266.0,
+    233.0,
+    200.0,
+    166.0,
+    133.0,
+    100.0,
+    67.0,
+    33.0
+  ],
+  "feature_count": 56320,
+  "capture_mode": "grid",
+  "observations": [
+    {
+      "key": "loop_05__mid_block",
+      "module": "mid_block",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_05__conv_out_input",
+      "module": "conv_out:input",
+      "call": 5,
+      "call_index": 4,
+      "final_call": false,
+      "timestep": 866.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__mid_block",
+      "module": "mid_block",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_15__conv_out_input",
+      "module": "conv_out:input",
+      "call": 15,
+      "call_index": 14,
+      "final_call": false,
+      "timestep": 533.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__mid_block",
+      "module": "mid_block",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_25__conv_out_input",
+      "module": "conv_out:input",
+      "call": 25,
+      "call_index": 24,
+      "final_call": false,
+      "timestep": 200.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__mid_block",
+      "module": "mid_block",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__up_blocks_0_attentions_2",
+      "module": "up_blocks.0.attentions.2",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        1280,
+        32,
+        32
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__up_blocks_1_attentions_2",
+      "module": "up_blocks.1.attentions.2",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        640,
+        64,
+        64
+      ],
+      "dtype": "float16"
+    },
+    {
+      "key": "loop_30__conv_out_input",
+      "module": "conv_out:input",
+      "call": 30,
+      "call_index": 29,
+      "final_call": true,
+      "timestep": 33.0,
+      "shape": [
+        2,
+        320,
+        128,
+        128
+      ],
+      "dtype": "float16"
+    }
+  ],
+  "elapsed_seconds": 30.703000000008615,
+  "peak_cuda_allocated_bytes": 4000139776,
+  "peak_cuda_reserved_bytes": 5372903424,
+  "sha256": {
+    "image": "99c1bfeb37e7b6b4ed3920a90811729bda8e0746d9f5bbe10347d3ebe8f0fa4d",
+    "activation": "9046c433f1f2123a21a42716349afee02e28d6968b46ad509cc741d81b3004e4",
+    "features": "1c0afb7f9cd2d0120ce026701b36e0e356425c9209fec71a14880c9c7aa9aff2"
+  }
+}

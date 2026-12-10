@@ -1,0 +1,10 @@
+ABSENT
+  OR (up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_50 < -0.08723484 AND up_blocks.1.attentions.2[call=15].negative.spatial_mean.channel_443 < 0.38765934 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_1 ≥ -0.22572371)
+  OR (up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_50 < -0.08723484 AND up_blocks.1.attentions.2[call=15].negative.spatial_mean.channel_443 ≥ 0.38765934 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_510 < -0.18607973)
+  OR (up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_50 < -0.08723484 AND up_blocks.1.attentions.2[call=15].negative.spatial_mean.channel_443 ≥ 0.38765934 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_510 ≥ -0.18607973)
+  OR (up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_50 ≥ -0.08723484 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_510 ≥ -0.18607973 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_131 ≥ 0.23019674)
+PRESENT
+  OR (up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_50 < -0.08723484 AND up_blocks.1.attentions.2[call=15].negative.spatial_mean.channel_443 < 0.38765934 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_1 < -0.22572371)
+  OR (up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_50 ≥ -0.08723484 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_510 < -0.18607973 AND up_blocks.1.attentions.2[call=15].negative.spatial_mean.channel_270 < -0.18127041)
+  OR (up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_50 ≥ -0.08723484 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_510 < -0.18607973 AND up_blocks.1.attentions.2[call=15].negative.spatial_mean.channel_270 ≥ -0.18127041)
+  OR (up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_50 ≥ -0.08723484 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_510 ≥ -0.18607973 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_131 < 0.23019674)

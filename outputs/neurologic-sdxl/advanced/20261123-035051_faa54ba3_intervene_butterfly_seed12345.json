@@ -1,0 +1,1180 @@
+{
+  "mode": "intervene",
+  "seed": 12345,
+  "prompt": "masterpiece,best quality,amazing quality,very aesthetic,perfect composition,absurdres,incredibly absurdres,sfw,butterfly resting on a flower, garden,",
+  "negative_prompt": "deformed,lowres, bad anatomy, extra digits, fewer digits, worst quality, bad quality, sketch, jpeg artifacts, signature, watermark, username, conjoined, bad ai-generated,worst detail,low quality,patreon username,patreon logo,artist name,poorly drawn,letterbox,border,nsfw,",
+  "concept": "butterfly",
+  "training_fingerprint": "19c8fbb890a40ec4109447ef12971ee0b35d2ec576a0bd9e3ab75298ad4a4da1",
+  "checkpoint_sha256": "dd08fa32f98d05a2443ca1419e46df1575a0811f6e3b246d9dd47ff20f5eb66a",
+  "implementation_sha256": "d105492692c9ce461ada41cc6be534215ed357aea387dcda8759289bc08ad138",
+  "settings": {
+    "steps": 30,
+    "scheduler": "DPM++ 2M SDE",
+    "cfg_scale": 3.0,
+    "width": 1024,
+    "height": 1024,
+    "unet_fp8": true,
+    "vae": "models\\sdxl\\juggernautXL_ragnarok\\juggernautXL_ragnarok.safetensors",
+    "compute_dtype": "torch.float16"
+  },
+  "scheduler_configuration": {
+    "num_train_timesteps": 1000,
+    "beta_start": 0.00085,
+    "beta_end": 0.012,
+    "beta_schedule": "scaled_linear",
+    "trained_betas": null,
+    "solver_order": 2,
+    "prediction_type": "epsilon",
+    "thresholding": false,
+    "dynamic_thresholding_ratio": 0.995,
+    "sample_max_value": 1.0,
+    "algorithm_type": "sde-dpmsolver++",
+    "solver_type": "midpoint",
+    "lower_order_final": true,
+    "euler_at_final": false,
+    "use_karras_sigmas": false,
+    "use_exponential_sigmas": false,
+    "use_beta_sigmas": false,
+    "use_lu_lambdas": false,
+    "use_flow_sigmas": false,
+    "flow_shift": 1.0,
+    "final_sigmas_type": "zero",
+    "lambda_min_clipped": "-Infinity",
+    "variance_type": null,
+    "timestep_spacing": "linspace",
+    "steps_offset": 1,
+    "rescale_betas_zero_snr": false,
+    "use_dynamic_shifting": false,
+    "time_shift_type": "exponential",
+    "_use_default_values": [
+      "lower_order_final",
+      "use_karras_sigmas",
+      "euler_at_final",
+      "flow_shift",
+      "use_beta_sigmas",
+      "dynamic_thresholding_ratio",
+      "final_sigmas_type",
+      "trained_betas",
+      "solver_type",
+      "variance_type",
+      "rescale_betas_zero_snr",
+      "use_exponential_sigmas",
+      "lambda_min_clipped",
+      "timestep_spacing",
+      "use_dynamic_shifting",
+      "use_lu_lambdas",
+      "thresholding",
+      "sample_max_value",
+      "time_shift_type",
+      "use_flow_sigmas"
+    ]
+  },
+  "timesteps": [
+    999.0,
+    966.0,
+    932.0,
+    899.0,
+    866.0,
+    832.0,
+    799.0,
+    766.0,
+    733.0,
+    699.0,
+    666.0,
+    633.0,
+    599.0,
+    566.0,
+    533.0,
+    499.0,
+    466.0,
+    433.0,
+    400.0,
+    366.0,
+    333.0,
+    300.0,
+    266.0,
+    233.0,
+    200.0,
+    166.0,
+    133.0,
+    100.0,
+    67.0,
+    33.0
+  ],
+  "versions": {
+    "torch": "2.14.1+cu126",
+    "diffusers": "0.43.0",
+    "numpy": "2.5.4"
+  },
+  "denoising_seconds": 20.860000000000582,
+  "intervention": {
+    "concept": "butterfly",
+    "config": {
+      "policy": "mild",
+      "projection": "boundary",
+      "bounds": null,
+      "max_trials": 128,
+      "projection_retries": 6,
+      "mean_iterations": 48,
+      "margin": 1e-05,
+      "seed": 20261123
+    },
+    "observe_only": false,
+    "forest_path": "E:\\cs521 - project\\project\\outputs\\neurologic-sdxl\\attempt2-grid-pilot\\analysis\\decision_forest\\unweighted\\multiple_layers_multiple_loops\\butterfly_forest.json",
+    "forest_sha256": "9e68c4963329d2b63d9bb4b2a56442fc02c37e0b1d5a303d878e3217cc32100c",
+    "schema_sha256": "c1ea657c4980a9429586481d6e179ce37c6a2e0349fee516de5d8d231f794a4f",
+    "simplification": [
+      {
+        "tree_id": "mid_block@5",
+        "original_nodes": 49,
+        "simplified_nodes": 29
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@5",
+        "original_nodes": 43,
+        "simplified_nodes": 33
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@5",
+        "original_nodes": 51,
+        "simplified_nodes": 35
+      },
+      {
+        "tree_id": "conv_out:input@5",
+        "original_nodes": 15,
+        "simplified_nodes": 7
+      },
+      {
+        "tree_id": "mid_block@15",
+        "original_nodes": 49,
+        "simplified_nodes": 35
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@15",
+        "original_nodes": 45,
+        "simplified_nodes": 31
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@15",
+        "original_nodes": 51,
+        "simplified_nodes": 25
+      },
+      {
+        "tree_id": "conv_out:input@15",
+        "original_nodes": 47,
+        "simplified_nodes": 15
+      },
+      {
+        "tree_id": "mid_block@25",
+        "original_nodes": 47,
+        "simplified_nodes": 39
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@25",
+        "original_nodes": 51,
+        "simplified_nodes": 33
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@25",
+        "original_nodes": 53,
+        "simplified_nodes": 33
+      },
+      {
+        "tree_id": "conv_out:input@25",
+        "original_nodes": 13,
+        "simplified_nodes": 11
+      },
+      {
+        "tree_id": "mid_block@30",
+        "original_nodes": 53,
+        "simplified_nodes": 37
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@30",
+        "original_nodes": 55,
+        "simplified_nodes": 39
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@30",
+        "original_nodes": 53,
+        "simplified_nodes": 39
+      },
+      {
+        "tree_id": "conv_out:input@30",
+        "original_nodes": 15,
+        "simplified_nodes": 7
+      }
+    ],
+    "events": [
+      {
+        "tree_id": "mid_block@5",
+        "module": "mid_block",
+        "call": 5,
+        "before": 0,
+        "after": 0,
+        "status": "negative",
+        "trials": [],
+        "l2": 0.0,
+        "reset": false,
+        "before_features": {
+          "2633": -0.20142900943756104,
+          "2762": -1.370030164718628,
+          "2895": 0.32634782791137695,
+          "2990": -0.4957861304283142,
+          "3044": 1.284193992614746,
+          "3087": -0.21035552024841309,
+          "3220": 1.6511658430099487,
+          "3394": -1.897907018661499,
+          "3566": -1.3921849727630615,
+          "3812": -1.5319637060165405,
+          "4811": 10.2265625,
+          "4885": 12.3671875
+        },
+        "after_features": {
+          "2633": -0.20142900943756104,
+          "2762": -1.370030164718628,
+          "2895": 0.32634782791137695,
+          "2990": -0.4957861304283142,
+          "3044": 1.284193992614746,
+          "3087": -0.21035552024841309,
+          "3220": 1.6511658430099487,
+          "3394": -1.897907018661499,
+          "3566": -1.3921849727630615,
+          "3812": -1.5319637060165405,
+          "4811": 10.2265625,
+          "4885": 12.3671875
+        },
+        "timestep": 866.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@5",
+        "module": "up_blocks.0.attentions.2",
+        "call": 5,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 2980,
+            "branch": "positive",
+            "channel": 420,
+            "statistic": "spatial_mean",
+            "target": 0.1358642578125,
+            "retry": 0,
+            "feasible": true,
+            "actual": 0.13574367761611938,
+            "prediction": 0
+          }
+        ],
+        "l2": 6.53804868499835,
+        "reset": false,
+        "before_features": {
+          "2572": -0.8217243552207947,
+          "2602": 0.5360373258590698,
+          "2764": 1.6554756164550781,
+          "2848": -3.8724536895751953,
+          "2932": 0.5845561027526855,
+          "2965": -2.2895889282226562,
+          "2980": 0.34005701541900635,
+          "3156": -2.079648494720459,
+          "3222": -0.5088753700256348,
+          "3654": 0.1329614818096161,
+          "3664": -0.12508553266525269,
+          "3706": -0.37732958793640137,
+          "3728": -0.3507211208343506,
+          "3828": -1.7018769979476929
+        },
+        "after_features": {
+          "2572": -0.8217243552207947,
+          "2602": 0.5360373258590698,
+          "2764": 1.6554756164550781,
+          "2848": -3.8724536895751953,
+          "2932": 0.5845561027526855,
+          "2965": -2.2895889282226562,
+          "2980": 0.13574367761611938,
+          "3156": -2.079648494720459,
+          "3222": -0.5088753700256348,
+          "3654": 0.1329614818096161,
+          "3664": -0.12508553266525269,
+          "3706": -0.37732958793640137,
+          "3728": -0.3507211208343506,
+          "3828": -1.7018769979476929
+        },
+        "timestep": 866.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@5",
+        "module": "up_blocks.1.attentions.2",
+        "call": 5,
+        "before": 0,
+        "after": 0,
+        "status": "negative",
+        "trials": [],
+        "l2": 0.0,
+        "reset": false,
+        "before_features": {
+          "1282": -0.3672698736190796,
+          "1334": 0.5041159391403198,
+          "1362": 0.025281330570578575,
+          "1364": -0.3143169581890106,
+          "1394": -0.039091117680072784,
+          "1429": 0.3020910918712616,
+          "1440": 0.051978699862957,
+          "1495": -0.47607123851776123,
+          "1540": -0.04628285765647888,
+          "1628": 0.41505569219589233,
+          "1640": 0.3720833659172058,
+          "1707": 0.15668264031410217,
+          "1796": 0.2596411108970642,
+          "1840": 0.21424008905887604
+        },
+        "after_features": {
+          "1282": -0.3672698736190796,
+          "1334": 0.5041159391403198,
+          "1362": 0.025281330570578575,
+          "1364": -0.3143169581890106,
+          "1394": -0.039091117680072784,
+          "1429": 0.3020910918712616,
+          "1440": 0.051978699862957,
+          "1495": -0.47607123851776123,
+          "1540": -0.04628285765647888,
+          "1628": 0.41505569219589233,
+          "1640": 0.3720833659172058,
+          "1707": 0.15668264031410217,
+          "1796": 0.2596411108970642,
+          "1840": 0.21424008905887604
+        },
+        "timestep": 866.0,
+        "shape": [
+          2,
+          640,
+          64,
+          64
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "conv_out:input@5",
+        "module": "conv_out:input",
+        "call": 5,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 732,
+            "branch": "positive",
+            "channel": 92,
+            "statistic": "spatial_mean",
+            "target": 0.058929443359375,
+            "retry": 0,
+            "feasible": true,
+            "actual": 0.05893012136220932,
+            "prediction": 0
+          }
+        ],
+        "l2": 1.2812202055013633,
+        "reset": false,
+        "before_features": {
+          "165": -0.007212815340608358,
+          "732": 0.048920609056949615,
+          "882": 0.04727490618824959
+        },
+        "after_features": {
+          "165": -0.007212815340608358,
+          "732": 0.05893012136220932,
+          "882": 0.04727490618824959
+        },
+        "timestep": 866.0,
+        "shape": [
+          2,
+          320,
+          128,
+          128
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "mid_block@15",
+        "module": "mid_block",
+        "call": 15,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 4922,
+            "branch": "positive",
+            "channel": 1082,
+            "statistic": "spatial_max",
+            "target": 16.859375,
+            "retry": 0,
+            "feasible": true,
+            "actual": 16.859375,
+            "prediction": 1
+          },
+          {
+            "feature": 4152,
+            "branch": "positive",
+            "channel": 312,
+            "statistic": "spatial_max",
+            "target": 14.984375,
+            "retry": 0,
+            "feasible": true,
+            "actual": 14.984375,
+            "prediction": 0
+          }
+        ],
+        "l2": 5.098277320882516,
+        "reset": false,
+        "before_features": {
+          "1138": -0.23012655973434448,
+          "1479": 26.859375,
+          "2656": -1.0902245044708252,
+          "2895": 1.5294915437698364,
+          "2990": 0.013677060604095459,
+          "3063": -1.7575018405914307,
+          "3554": -0.12182040512561798,
+          "3649": 1.4688844680786133,
+          "4057": 18.75,
+          "4152": 18.640625,
+          "4314": 13.359375,
+          "4707": 20.453125,
+          "4922": 22.09375
+        },
+        "after_features": {
+          "1138": -0.23012655973434448,
+          "1479": 26.859375,
+          "2656": -1.0902245044708252,
+          "2895": 1.5294915437698364,
+          "2990": 0.013677060604095459,
+          "3063": -1.7575018405914307,
+          "3554": -0.12182040512561798,
+          "3649": 1.4688844680786133,
+          "4057": 18.75,
+          "4152": 14.984375,
+          "4314": 13.359375,
+          "4707": 20.453125,
+          "4922": 22.09375
+        },
+        "timestep": 533.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@15",
+        "module": "up_blocks.0.attentions.2",
+        "call": 15,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 3300,
+            "branch": "positive",
+            "channel": 740,
+            "statistic": "spatial_mean",
+            "target": -0.0755615234375,
+            "retry": 0,
+            "feasible": true,
+            "actual": -0.07524657249450684,
+            "prediction": 1
+          },
+          {
+            "feature": 3762,
+            "branch": "positive",
+            "channel": 1202,
+            "statistic": "spatial_mean",
+            "target": 0.1083984375,
+            "retry": 0,
+            "feasible": true,
+            "actual": 0.10836911201477051,
+            "prediction": 1
+          },
+          {
+            "feature": 103,
+            "branch": "negative",
+            "channel": 103,
+            "statistic": "spatial_mean",
+            "target": -0.7978515625,
+            "retry": 0,
+            "feasible": true,
+            "actual": -0.7975356578826904,
+            "prediction": 0
+          }
+        ],
+        "l2": 19.600024169995468,
+        "reset": false,
+        "before_features": {
+          "103": -1.4100360870361328,
+          "512": 1.3628978729248047,
+          "1146": 0.5699319839477539,
+          "1392": 12.9296875,
+          "2663": -1.2165846824645996,
+          "2713": -0.31850260496139526,
+          "3300": -0.61742103099823,
+          "3555": -0.33430975675582886,
+          "3706": 0.5900124311447144,
+          "3728": -0.49728965759277344,
+          "3762": -0.1342877745628357,
+          "4749": 8.671875
+        },
+        "after_features": {
+          "103": -0.7975356578826904,
+          "512": 1.3628978729248047,
+          "1146": 0.5699319839477539,
+          "1392": 12.9296875,
+          "2663": -1.2165846824645996,
+          "2713": -0.31850260496139526,
+          "3300": -0.61742103099823,
+          "3555": -0.33430975675582886,
+          "3706": 0.5900124311447144,
+          "3728": -0.49728965759277344,
+          "3762": -0.1342877745628357,
+          "4749": 8.671875
+        },
+        "timestep": 533.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@15",
+        "module": "up_blocks.1.attentions.2",
+        "call": 15,
+        "before": 0,
+        "after": 0,
+        "status": "negative",
+        "trials": [],
+        "l2": 0.0,
+        "reset": false,
+        "before_features": {
+          "547": -0.038001082837581635,
+          "1280": -0.289841890335083,
+          "1286": 0.3866327702999115,
+          "1385": -0.47513967752456665,
+          "1491": 0.02730673737823963,
+          "1755": 0.22790314257144928,
+          "1765": 0.11368340253829956,
+          "1827": -0.06204257905483246,
+          "2037": 5.28125,
+          "2296": 4.3984375
+        },
+        "after_features": {
+          "547": -0.038001082837581635,
+          "1280": -0.289841890335083,
+          "1286": 0.3866327702999115,
+          "1385": -0.47513967752456665,
+          "1491": 0.02730673737823963,
+          "1755": 0.22790314257144928,
+          "1765": 0.11368340253829956,
+          "1827": -0.06204257905483246,
+          "2037": 5.28125,
+          "2296": 4.3984375
+        },
+        "timestep": 533.0,
+        "shape": [
+          2,
+          640,
+          64,
+          64
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "conv_out:input@15",
+        "module": "conv_out:input",
+        "call": 15,
+        "before": 0,
+        "after": 0,
+        "status": "negative",
+        "trials": [],
+        "l2": 0.0,
+        "reset": false,
+        "before_features": {
+          "100": -0.16908523440361023,
+          "254": 0.01379326544702053,
+          "309": 0.04853104427456856,
+          "716": -0.22582992911338806,
+          "866": 0.04586325213313103,
+          "882": 0.03278568387031555,
+          "955": -0.05309854447841644
+        },
+        "after_features": {
+          "100": -0.16908523440361023,
+          "254": 0.01379326544702053,
+          "309": 0.04853104427456856,
+          "716": -0.22582992911338806,
+          "866": 0.04586325213313103,
+          "882": 0.03278568387031555,
+          "955": -0.05309854447841644
+        },
+        "timestep": 533.0,
+        "shape": [
+          2,
+          320,
+          128,
+          128
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "mid_block@25",
+        "module": "mid_block",
+        "call": 25,
+        "before": 1,
+        "after": 1,
+        "status": "no_feasible_negative_found",
+        "trials": [
+          {
+            "feature": 4964,
+            "branch": "positive",
+            "channel": 1124,
+            "statistic": "spatial_max",
+            "target": 14.59375,
+            "retry": 0,
+            "feasible": true,
+            "actual": 14.59375,
+            "prediction": 1
+          },
+          {
+            "feature": 1965,
+            "branch": "negative",
+            "channel": 685,
+            "statistic": "spatial_max",
+            "target": 15.859375,
+            "retry": 0,
+            "feasible": true,
+            "actual": 15.859375,
+            "prediction": 1
+          },
+          {
+            "feature": 4922,
+            "branch": "positive",
+            "channel": 1082,
+            "statistic": "spatial_max",
+            "target": 17.546875,
+            "retry": 0,
+            "feasible": true,
+            "actual": 17.546875,
+            "prediction": 1
+          },
+          {
+            "feature": 1479,
+            "branch": "negative",
+            "channel": 199,
+            "statistic": "spatial_max",
+            "target": 22.390625,
+            "retry": 0,
+            "feasible": true,
+            "actual": 22.390625,
+            "prediction": 1
+          }
+        ],
+        "l2": 0.0,
+        "reset": false,
+        "before_features": {
+          "40": -0.8744707107543945,
+          "888": 0.012470841407775879,
+          "1479": 24.390625,
+          "1965": 16.359375,
+          "2799": -0.051191091537475586,
+          "3532": -0.797031044960022,
+          "3566": -1.68550443649292,
+          "3709": -2.6626391410827637,
+          "3754": -1.174237847328186,
+          "3832": -3.1075382232666016,
+          "3986": 20.203125,
+          "4057": 22.671875,
+          "4314": 16.515625,
+          "4922": 23.796875,
+          "4964": 16.9375
+        },
+        "after_features": {
+          "40": -0.8744707107543945,
+          "888": 0.012470841407775879,
+          "1479": 24.390625,
+          "1965": 16.359375,
+          "2799": -0.051191091537475586,
+          "3532": -0.797031044960022,
+          "3566": -1.68550443649292,
+          "3709": -2.6626391410827637,
+          "3754": -1.174237847328186,
+          "3832": -3.1075382232666016,
+          "3986": 20.203125,
+          "4057": 22.671875,
+          "4314": 16.515625,
+          "4922": 23.796875,
+          "4964": 16.9375
+        },
+        "timestep": 200.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@25",
+        "module": "up_blocks.0.attentions.2",
+        "call": 25,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 921,
+            "branch": "negative",
+            "channel": 921,
+            "statistic": "spatial_mean",
+            "target": 0.367431640625,
+            "retry": 0,
+            "feasible": true,
+            "actual": 0.36742234230041504,
+            "prediction": 0
+          }
+        ],
+        "l2": 28.88455766663225,
+        "reset": false,
+        "before_features": {
+          "103": -1.4878380298614502,
+          "686": 0.14380446076393127,
+          "817": -0.2488425374031067,
+          "874": 0.19190728664398193,
+          "921": -0.5352199077606201,
+          "2189": 10.5,
+          "2837": 0.38900506496429443,
+          "3072": 0.6965591907501221,
+          "3225": -0.8965831398963928,
+          "3300": -0.8046128749847412,
+          "4979": 24.96875,
+          "5019": 23.0
+        },
+        "after_features": {
+          "103": -1.4878380298614502,
+          "686": 0.14380446076393127,
+          "817": -0.2488425374031067,
+          "874": 0.19190728664398193,
+          "921": 0.36742234230041504,
+          "2189": 10.5,
+          "2837": 0.38900506496429443,
+          "3072": 0.6965591907501221,
+          "3225": -0.8965831398963928,
+          "3300": -0.8046128749847412,
+          "4979": 24.96875,
+          "5019": 23.0
+        },
+        "timestep": 200.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@25",
+        "module": "up_blocks.1.attentions.2",
+        "call": 25,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 439,
+            "branch": "negative",
+            "channel": 439,
+            "statistic": "spatial_mean",
+            "target": 0.03192138671875,
+            "retry": 0,
+            "feasible": true,
+            "actual": 0.031892403960227966,
+            "prediction": 1
+          },
+          {
+            "feature": 1016,
+            "branch": "negative",
+            "channel": 376,
+            "statistic": "spatial_max",
+            "target": 4.6484375,
+            "retry": 0,
+            "feasible": true,
+            "actual": 4.6484375,
+            "prediction": 0
+          }
+        ],
+        "l2": 2.235088527897511,
+        "reset": false,
+        "before_features": {
+          "275": 0.07996556162834167,
+          "439": -0.1940569132566452,
+          "793": 4.5546875,
+          "830": 13.5234375,
+          "1016": 6.73046875,
+          "1404": -0.20109927654266357,
+          "1719": -0.2293430119752884,
+          "1780": 0.25198256969451904,
+          "1788": 1.1609827280044556,
+          "1827": 0.189988911151886,
+          "2073": 4.546875,
+          "2296": 6.4765625
+        },
+        "after_features": {
+          "275": 0.07996556162834167,
+          "439": -0.1940569132566452,
+          "793": 4.5546875,
+          "830": 13.5234375,
+          "1016": 4.6484375,
+          "1404": -0.20109927654266357,
+          "1719": -0.2293430119752884,
+          "1780": 0.25198256969451904,
+          "1788": 1.1609827280044556,
+          "1827": 0.189988911151886,
+          "2073": 4.546875,
+          "2296": 6.4765625
+        },
+        "timestep": 200.0,
+        "shape": [
+          2,
+          640,
+          64,
+          64
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "conv_out:input@25",
+        "module": "conv_out:input",
+        "call": 25,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 747,
+            "branch": "positive",
+            "channel": 107,
+            "statistic": "spatial_mean",
+            "target": 0.0281982421875,
+            "retry": 0,
+            "feasible": true,
+            "actual": 0.028201749548316002,
+            "prediction": 0
+          }
+        ],
+        "l2": 2.7380388248287812,
+        "reset": false,
+        "before_features": {
+          "114": 0.021321650594472885,
+          "226": 0.055805496871471405,
+          "309": 0.022797254845499992,
+          "315": -0.06345249712467194,
+          "747": 0.00681084580719471
+        },
+        "after_features": {
+          "114": 0.021321650594472885,
+          "226": 0.055805496871471405,
+          "309": 0.022797254845499992,
+          "315": -0.06345249712467194,
+          "747": 0.028201749548316002
+        },
+        "timestep": 200.0,
+        "shape": [
+          2,
+          320,
+          128,
+          128
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "mid_block@30",
+        "module": "mid_block",
+        "call": 30,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 3444,
+            "branch": "positive",
+            "channel": 884,
+            "statistic": "spatial_mean",
+            "target": -1.3876953125,
+            "retry": 0,
+            "feasible": true,
+            "actual": -1.387800693511963,
+            "prediction": 0
+          }
+        ],
+        "l2": 6.267204567156777,
+        "reset": false,
+        "before_features": {
+          "40": -0.7518798112869263,
+          "888": -0.8186218738555908,
+          "1272": -2.8645482063293457,
+          "1426": 20.375,
+          "1479": 27.671875,
+          "1754": 16.890625,
+          "2404": 18.1875,
+          "3444": -1.5836492776870728,
+          "3448": -1.0770007371902466,
+          "3709": -2.089674949645996,
+          "3986": 20.859375,
+          "4021": 30.734375,
+          "4057": 18.171875,
+          "4091": 16.65625,
+          "4811": 14.515625,
+          "4922": 23.21875
+        },
+        "after_features": {
+          "40": -0.7518798112869263,
+          "888": -0.8186218738555908,
+          "1272": -2.8645482063293457,
+          "1426": 20.375,
+          "1479": 27.671875,
+          "1754": 16.890625,
+          "2404": 18.1875,
+          "3444": -1.387800693511963,
+          "3448": -1.0770007371902466,
+          "3709": -2.089674949645996,
+          "3986": 20.859375,
+          "4021": 30.734375,
+          "4057": 18.171875,
+          "4091": 16.65625,
+          "4811": 14.515625,
+          "4922": 23.21875
+        },
+        "timestep": 33.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@30",
+        "module": "up_blocks.0.attentions.2",
+        "call": 30,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 5019,
+            "branch": "positive",
+            "channel": 1179,
+            "statistic": "spatial_max",
+            "target": 10.0625,
+            "retry": 0,
+            "feasible": true,
+            "actual": 10.0625,
+            "prediction": 1
+          },
+          {
+            "feature": 3264,
+            "branch": "positive",
+            "channel": 704,
+            "statistic": "spatial_mean",
+            "target": -0.79931640625,
+            "retry": 0,
+            "feasible": true,
+            "actual": -0.7993731498718262,
+            "prediction": 0
+          }
+        ],
+        "l2": 5.702540099838345,
+        "reset": false,
+        "before_features": {
+          "286": -0.1422438621520996,
+          "345": 0.6413626074790955,
+          "542": 0.4850909113883972,
+          "686": -0.021453440189361572,
+          "817": 0.12107682228088379,
+          "1262": -0.005926549434661865,
+          "2765": 0.19907653331756592,
+          "3072": 0.25351613759994507,
+          "3264": -0.9775763750076294,
+          "3420": -0.04121062159538269,
+          "3822": -0.026376724243164062,
+          "3993": 9.171875,
+          "4147": 19.234375,
+          "4176": 12.453125,
+          "4820": 24.078125,
+          "5019": 20.0625
+        },
+        "after_features": {
+          "286": -0.1422438621520996,
+          "345": 0.6413626074790955,
+          "542": 0.4850909113883972,
+          "686": -0.021453440189361572,
+          "817": 0.12107682228088379,
+          "1262": -0.005926549434661865,
+          "2765": 0.19907653331756592,
+          "3072": 0.25351613759994507,
+          "3264": -0.7993731498718262,
+          "3420": -0.04121062159538269,
+          "3822": -0.026376724243164062,
+          "3993": 9.171875,
+          "4147": 19.234375,
+          "4176": 12.453125,
+          "4820": 24.078125,
+          "5019": 20.0625
+        },
+        "timestep": 33.0,
+        "shape": [
+          2,
+          1280,
+          32,
+          32
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@30",
+        "module": "up_blocks.1.attentions.2",
+        "call": 30,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 509,
+            "branch": "negative",
+            "channel": 509,
+            "statistic": "spatial_mean",
+            "target": 0.225341796875,
+            "retry": 0,
+            "feasible": true,
+            "actual": 0.22534780204296112,
+            "prediction": 0
+          }
+        ],
+        "l2": 11.816228808398785,
+        "reset": false,
+        "before_features": {
+          "188": -0.2148924320936203,
+          "492": -0.21428467333316803,
+          "508": 0.294716477394104,
+          "509": 0.4099763333797455,
+          "580": 0.15373598039150238,
+          "637": -0.39520716667175293,
+          "1016": 4.8828125,
+          "1272": 3.404296875,
+          "1670": -0.3457908630371094,
+          "1693": -0.14307129383087158,
+          "1700": 0.07734532654285431,
+          "1788": 0.30779755115509033,
+          "1860": 0.16820865869522095,
+          "1879": -0.2750454843044281,
+          "2073": 3.4921875,
+          "2198": 2.796875,
+          "2296": 4.8984375
+        },
+        "after_features": {
+          "188": -0.2148924320936203,
+          "492": -0.21428467333316803,
+          "508": 0.294716477394104,
+          "509": 0.22534780204296112,
+          "580": 0.15373598039150238,
+          "637": -0.39520716667175293,
+          "1016": 4.8828125,
+          "1272": 3.404296875,
+          "1670": -0.3457908630371094,
+          "1693": -0.14307129383087158,
+          "1700": 0.07734532654285431,
+          "1788": 0.30779755115509033,
+          "1860": 0.16820865869522095,
+          "1879": -0.2750454843044281,
+          "2073": 3.4921875,
+          "2198": 2.796875,
+          "2296": 4.8984375
+        },
+        "timestep": 33.0,
+        "shape": [
+          2,
+          640,
+          64,
+          64
+        ],
+        "dtype": "torch.float16"
+      },
+      {
+        "tree_id": "conv_out:input@30",
+        "module": "conv_out:input",
+        "call": 30,
+        "before": 1,
+        "after": 0,
+        "status": "projected_negative",
+        "trials": [
+          {
+            "feature": 1023,
+            "branch": "positive",
+            "channel": 63,
+            "statistic": "spatial_max",
+            "target": 1.1708984375,
+            "retry": 0,
+            "feasible": true,
+            "actual": 1.1708984375,
+            "prediction": 0
+          }
+        ],
+        "l2": 0.2951239089654825,
+        "reset": false,
+        "before_features": {
+          "741": 0.010052426718175411,
+          "949": 0.00845036469399929,
+          "1023": 1.392578125
+        },
+        "after_features": {
+          "741": 0.010052426718175411,
+          "949": 0.00845036469399929,
+          "1023": 1.1708984375
+        },
+        "timestep": 33.0,
+        "shape": [
+          2,
+          320,
+          128,
+          128
+        ],
+        "dtype": "torch.float16"
+      }
+    ],
+    "summary": {
+      "observations": 16,
+      "detections": 12,
+      "changed": 11,
+      "remaining_positive": 1
+    }
+  },
+  "image": "outputs\\neurologic-sdxl\\advanced\\20261123-035051_faa54ba3_intervene_butterfly_seed12345.png"
+}

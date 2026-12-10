@@ -1,0 +1,57 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.cache/
+
+# Virtual environments and local environment variables
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Build, packaging, and test artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Editor, operating-system, and temporary files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.tmp
+*.log
+
+# Project-specific exclusions
+/neurologic-image_classifiers/
+/outputs/neurologic-sdxl/attempt2-grid-pilot/intermediate/
+
+# Model weights (5.3 GB; several files exceed GitHub's 100 MB limit)
+/models/
+
+# Generated images
+/outputs/neurologic-sdxl/attempt2-grid-pilot/images/
+/outputs/neurologic-sdxl/advanced/*.png

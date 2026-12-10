@@ -1,0 +1,340 @@
+{
+  "mode": "baseline",
+  "seed": 12345,
+  "prompt": "masterpiece,best quality,amazing quality,very aesthetic,perfect composition,absurdres,incredibly absurdres,sfw,",
+  "negative_prompt": "deformed,lowres, bad anatomy, extra digits, fewer digits, worst quality, bad quality, sketch, jpeg artifacts, signature, watermark, username, conjoined, bad ai-generated,worst detail,low quality,patreon username,patreon logo,artist name,poorly drawn,letterbox,border,nsfw,",
+  "concept": "car",
+  "training_fingerprint": "19c8fbb890a40ec4109447ef12971ee0b35d2ec576a0bd9e3ab75298ad4a4da1",
+  "checkpoint_sha256": "dd08fa32f98d05a2443ca1419e46df1575a0811f6e3b246d9dd47ff20f5eb66a",
+  "implementation_sha256": "0c2c486e51f803dbab3485c407f19d238b9c4132ee823390dcfdd8035c71de22",
+  "settings": {
+    "steps": 30,
+    "scheduler": "DPM++ 2M SDE",
+    "cfg_scale": 3.0,
+    "width": 1024,
+    "height": 1024,
+    "unet_fp8": true,
+    "vae": "models\\sdxl\\juggernautXL_ragnarok\\juggernautXL_ragnarok.safetensors",
+    "compute_dtype": "torch.float16"
+  },
+  "scheduler_configuration": {
+    "num_train_timesteps": 1000,
+    "beta_start": 0.00085,
+    "beta_end": 0.012,
+    "beta_schedule": "scaled_linear",
+    "trained_betas": null,
+    "solver_order": 2,
+    "prediction_type": "epsilon",
+    "thresholding": false,
+    "dynamic_thresholding_ratio": 0.995,
+    "sample_max_value": 1.0,
+    "algorithm_type": "sde-dpmsolver++",
+    "solver_type": "midpoint",
+    "lower_order_final": true,
+    "euler_at_final": false,
+    "use_karras_sigmas": false,
+    "use_exponential_sigmas": false,
+    "use_beta_sigmas": false,
+    "use_lu_lambdas": false,
+    "use_flow_sigmas": false,
+    "flow_shift": 1.0,
+    "final_sigmas_type": "zero",
+    "lambda_min_clipped": "-Infinity",
+    "variance_type": null,
+    "timestep_spacing": "linspace",
+    "steps_offset": 1,
+    "rescale_betas_zero_snr": false,
+    "use_dynamic_shifting": false,
+    "time_shift_type": "exponential",
+    "_use_default_values": [
+      "rescale_betas_zero_snr",
+      "sample_max_value",
+      "time_shift_type",
+      "euler_at_final",
+      "use_beta_sigmas",
+      "use_lu_lambdas",
+      "flow_shift",
+      "dynamic_thresholding_ratio",
+      "use_karras_sigmas",
+      "use_exponential_sigmas",
+      "use_flow_sigmas",
+      "trained_betas",
+      "solver_type",
+      "variance_type",
+      "thresholding",
+      "use_dynamic_shifting",
+      "lambda_min_clipped",
+      "final_sigmas_type",
+      "timestep_spacing",
+      "lower_order_final"
+    ]
+  },
+  "timesteps": [
+    999.0,
+    966.0,
+    932.0,
+    899.0,
+    866.0,
+    832.0,
+    799.0,
+    766.0,
+    733.0,
+    699.0,
+    666.0,
+    633.0,
+    599.0,
+    566.0,
+    533.0,
+    499.0,
+    466.0,
+    433.0,
+    400.0,
+    366.0,
+    333.0,
+    300.0,
+    266.0,
+    233.0,
+    200.0,
+    166.0,
+    133.0,
+    100.0,
+    67.0,
+    33.0
+  ],
+  "versions": {
+    "torch": "2.14.1+cu126",
+    "diffusers": "0.43.0",
+    "numpy": "2.5.4"
+  },
+  "denoising_seconds": 19.515999999974156,
+  "intervention": {
+    "concept": "car",
+    "config": {
+      "policy": "mild",
+      "projection": "boundary",
+      "bounds": null,
+      "max_trials": 128,
+      "projection_retries": 6,
+      "mean_iterations": 48,
+      "margin": 1e-05,
+      "seed": 20261123,
+      "call_policy": "trained_only"
+    },
+    "call_mapping": [
+      {
+        "call": 1,
+        "tree_call": null
+      },
+      {
+        "call": 2,
+        "tree_call": null
+      },
+      {
+        "call": 3,
+        "tree_call": null
+      },
+      {
+        "call": 4,
+        "tree_call": null
+      },
+      {
+        "call": 5,
+        "tree_call": 5
+      },
+      {
+        "call": 6,
+        "tree_call": null
+      },
+      {
+        "call": 7,
+        "tree_call": null
+      },
+      {
+        "call": 8,
+        "tree_call": null
+      },
+      {
+        "call": 9,
+        "tree_call": null
+      },
+      {
+        "call": 10,
+        "tree_call": null
+      },
+      {
+        "call": 11,
+        "tree_call": null
+      },
+      {
+        "call": 12,
+        "tree_call": null
+      },
+      {
+        "call": 13,
+        "tree_call": null
+      },
+      {
+        "call": 14,
+        "tree_call": null
+      },
+      {
+        "call": 15,
+        "tree_call": 15
+      },
+      {
+        "call": 16,
+        "tree_call": null
+      },
+      {
+        "call": 17,
+        "tree_call": null
+      },
+      {
+        "call": 18,
+        "tree_call": null
+      },
+      {
+        "call": 19,
+        "tree_call": null
+      },
+      {
+        "call": 20,
+        "tree_call": null
+      },
+      {
+        "call": 21,
+        "tree_call": null
+      },
+      {
+        "call": 22,
+        "tree_call": null
+      },
+      {
+        "call": 23,
+        "tree_call": null
+      },
+      {
+        "call": 24,
+        "tree_call": null
+      },
+      {
+        "call": 25,
+        "tree_call": 25
+      },
+      {
+        "call": 26,
+        "tree_call": null
+      },
+      {
+        "call": 27,
+        "tree_call": null
+      },
+      {
+        "call": 28,
+        "tree_call": null
+      },
+      {
+        "call": 29,
+        "tree_call": null
+      },
+      {
+        "call": 30,
+        "tree_call": 30
+      }
+    ],
+    "observe_only": false,
+    "forest_path": "E:\\cs521 - project\\project\\outputs\\neurologic-sdxl\\attempt2-grid-pilot\\analysis\\decision_forest\\unweighted\\multiple_layers_multiple_loops\\car_forest.json",
+    "forest_sha256": "a6f9f7ba2185deae76d338b9e1d6a0f66861b7fd6d654a7974999866526786d1",
+    "schema_sha256": "c1ea657c4980a9429586481d6e179ce37c6a2e0349fee516de5d8d231f794a4f",
+    "simplification": [
+      {
+        "tree_id": "mid_block@5",
+        "original_nodes": 15,
+        "simplified_nodes": 7
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@5",
+        "original_nodes": 41,
+        "simplified_nodes": 29
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@5",
+        "original_nodes": 49,
+        "simplified_nodes": 35
+      },
+      {
+        "tree_id": "conv_out:input@5",
+        "original_nodes": 43,
+        "simplified_nodes": 25
+      },
+      {
+        "tree_id": "mid_block@15",
+        "original_nodes": 29,
+        "simplified_nodes": 25
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@15",
+        "original_nodes": 37,
+        "simplified_nodes": 29
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@15",
+        "original_nodes": 51,
+        "simplified_nodes": 33
+      },
+      {
+        "tree_id": "conv_out:input@15",
+        "original_nodes": 49,
+        "simplified_nodes": 31
+      },
+      {
+        "tree_id": "mid_block@25",
+        "original_nodes": 15,
+        "simplified_nodes": 11
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@25",
+        "original_nodes": 43,
+        "simplified_nodes": 33
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@25",
+        "original_nodes": 55,
+        "simplified_nodes": 37
+      },
+      {
+        "tree_id": "conv_out:input@25",
+        "original_nodes": 15,
+        "simplified_nodes": 13
+      },
+      {
+        "tree_id": "mid_block@30",
+        "original_nodes": 13,
+        "simplified_nodes": 7
+      },
+      {
+        "tree_id": "up_blocks.0.attentions.2@30",
+        "original_nodes": 43,
+        "simplified_nodes": 35
+      },
+      {
+        "tree_id": "up_blocks.1.attentions.2@30",
+        "original_nodes": 51,
+        "simplified_nodes": 29
+      },
+      {
+        "tree_id": "conv_out:input@30",
+        "original_nodes": 37,
+        "simplified_nodes": 27
+      }
+    ],
+    "events": [],
+    "summary": {
+      "observations": 0,
+      "detections": 0,
+      "changed": 0,
+      "remaining_positive": 0
+    }
+  },
+  "image": "outputs\\neurologic-sdxl\\advanced\\20261126-150423_7efe824f_baseline_car_seed12345.png"
+}

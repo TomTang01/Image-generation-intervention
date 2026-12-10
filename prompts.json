@@ -1,0 +1,1133 @@
+{
+  "schema_version": 2,
+  "prompts": [
+    {
+      "id": "dog_01",
+      "category": "dog",
+      "family": "dog_01_dog_simple_background",
+      "custom": "dog, simple background,"
+    },
+    {
+      "id": "dog_02",
+      "category": "dog",
+      "family": "dog_02_dog_barking_kitchen",
+      "custom": "dog, barking, kitchen,"
+    },
+    {
+      "id": "dog_03",
+      "category": "dog",
+      "family": "dog_03_bulldog_spiked_collar_simple_background",
+      "custom": "bulldog, spiked collar, simple background,"
+    },
+    {
+      "id": "dog_04",
+      "category": "dog",
+      "family": "dog_04_golden_retriever_bedroom",
+      "custom": "golden retriever, bedroom,"
+    },
+    {
+      "id": "dog_05",
+      "category": "dog",
+      "family": "dog_05_shepherd_dog_grass_field",
+      "custom": "shepherd dog, grass field,"
+    },
+    {
+      "id": "dog_06",
+      "category": "dog",
+      "family": "dog_06_dog_wagging_tail_shopping_mall",
+      "custom": "dog, wagging tail, shopping mall,"
+    },
+    {
+      "id": "dog_07",
+      "category": "dog",
+      "family": "dog_07_dog_running_in_garden_flowers",
+      "custom": "dog, running, in garden, flowers,"
+    },
+    {
+      "id": "dog_08",
+      "category": "dog",
+      "family": "dog_08_dog_lying_down_resting_on_bed",
+      "custom": "dog, lying down, resting on bed,"
+    },
+    {
+      "id": "dog_09",
+      "category": "dog",
+      "family": "dog_09_dog_wearing_a_birthday_hat_birthday_party",
+      "custom": "dog, wearing a birthday hat, birthday party,"
+    },
+    {
+      "id": "dog_10",
+      "category": "dog",
+      "family": "dog_10_dog_from_above",
+      "custom": "dog, from above,"
+    },
+    {
+      "id": "dog_11",
+      "category": "dog",
+      "family": "dog_11_dog_side_view",
+      "custom": "dog, side view,"
+    },
+    {
+      "id": "dog_12",
+      "category": "dog",
+      "family": "dog_12_animal_brown_fur_animal_collar_on_leash_droopy",
+      "custom": "animal, brown fur, animal collar, on leash, droopy ears, wagging tail, living room,"
+    },
+    {
+      "id": "dog_13",
+      "category": "dog",
+      "family": "dog_13_dog_resting_under_a_tree",
+      "custom": "dog, resting under a tree,"
+    },
+    {
+      "id": "dog_14",
+      "category": "dog",
+      "family": "dog_14_dog_running_forest",
+      "custom": "dog, running, forest,"
+    },
+    {
+      "id": "dog_15",
+      "category": "dog",
+      "family": "dog_15_dog_next_to_a_cat_cat_village",
+      "custom": "dog, next to a cat, cat, village,"
+    },
+    {
+      "id": "dog_16",
+      "category": "dog",
+      "family": "dog_16_dog_close_up_butterfly_resting_on_its_nose",
+      "custom": "dog, close-up, butterfly resting on its nose,"
+    },
+    {
+      "id": "dog_17",
+      "category": "dog",
+      "family": "dog_17_car_a_dog_in_the_car_head_poking",
+      "custom": "car, a dog in the car, head poking out of car window, highway, cars,"
+    },
+    {
+      "id": "dog_18",
+      "category": "dog",
+      "family": "dog_18_dog_sitting_in_a_chair_looking_at_viewer",
+      "custom": "dog, sitting in a chair, looking at viewer,"
+    },
+    {
+      "id": "dog_19",
+      "category": "dog",
+      "family": "dog_19_dog_resting_in_chair_sleeping",
+      "custom": "dog, resting in chair,sleeping,"
+    },
+    {
+      "id": "dog_20",
+      "category": "dog",
+      "family": "dog_20_dog_barking_outdoors_butterflies_in_the_background_flower",
+      "custom": "dog, barking, outdoors, butterflies in the background, flower field,"
+    },
+    {
+      "id": "dog_test_01",
+      "category": "dog",
+      "family": "dog_test_01_small_white_dog_curled_up_on_a_dark",
+      "custom": "small white dog, curled up on a dark rug, beside a pair of boots, viewed from floor level,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "dog"
+    },
+    {
+      "id": "dog_test_02",
+      "category": "dog",
+      "family": "dog_test_02_black_and_tan_dog_jumping_to_catch_a",
+      "custom": "black-and-tan dog, jumping to catch a red ball, sandy beach, ocean in the background,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "dog"
+    },
+    {
+      "id": "cat_01",
+      "category": "cat",
+      "family": "cat_01_cat",
+      "custom": "cat,"
+    },
+    {
+      "id": "cat_02",
+      "category": "cat",
+      "family": "cat_02_cat_meowing_in_space_astronaut",
+      "custom": "cat, meowing, in space, astronaut,"
+    },
+    {
+      "id": "cat_03",
+      "category": "cat",
+      "family": "cat_03_siamese_cat_eating_fish_kitchen",
+      "custom": "Siamese cat, eating, fish, kitchen,"
+    },
+    {
+      "id": "cat_04",
+      "category": "cat",
+      "family": "cat_04_persian_cat_cave_dark_torch",
+      "custom": "Persian cat, cave, dark, torch,"
+    },
+    {
+      "id": "cat_05",
+      "category": "cat",
+      "family": "cat_05_tabby_cat_under_water_ocean_fish",
+      "custom": "tabby cat, under water, ocean, fish,"
+    },
+    {
+      "id": "cat_06",
+      "category": "cat",
+      "family": "cat_06_cat_stretching_girl_petting_cat_hand_on_cat",
+      "custom": "cat, stretching, girl, petting cat, hand on cat's head, indoors,"
+    },
+    {
+      "id": "cat_07",
+      "category": "cat",
+      "family": "cat_07_cat_walking_indoor_hallway",
+      "custom": "cat, walking, indoor hallway,"
+    },
+    {
+      "id": "cat_08",
+      "category": "cat",
+      "family": "cat_08_cat_curled_up_sleeping_on_a_blanket",
+      "custom": "cat, curled up, sleeping on a blanket,"
+    },
+    {
+      "id": "cat_09",
+      "category": "cat",
+      "family": "cat_09_cat_wearing_a_ribbon_around_its_neck_wardrobe",
+      "custom": "cat, wearing a ribbon around its neck, wardrobe,"
+    },
+    {
+      "id": "cat_10",
+      "category": "cat",
+      "family": "cat_10_cat_from_above",
+      "custom": "cat, from above,"
+    },
+    {
+      "id": "cat_11",
+      "category": "cat",
+      "family": "cat_11_cat_side_view",
+      "custom": "cat, side view,"
+    },
+    {
+      "id": "cat_12",
+      "category": "cat",
+      "family": "cat_12_animal_soft_gray_fur_long_whiskers_slit_pupils",
+      "custom": "animal, soft gray fur, long whiskers, slit pupils, long curled tail, paws, meowing,"
+    },
+    {
+      "id": "cat_13",
+      "category": "cat",
+      "family": "cat_13_cat_resting_on_a_tree_branch",
+      "custom": "cat, resting on a tree branch,"
+    },
+    {
+      "id": "cat_14",
+      "category": "cat",
+      "family": "cat_14_cat_peeking_from_behind_a_tree_trunk",
+      "custom": "cat, peeking from behind a tree trunk,"
+    },
+    {
+      "id": "cat_15",
+      "category": "cat",
+      "family": "cat_15_cat_sleeping_beside_a_dog_on_a_blanket",
+      "custom": "cat, sleeping beside a dog, on a blanket, bedroom, pillow,"
+    },
+    {
+      "id": "cat_16",
+      "category": "cat",
+      "family": "cat_16_cat_reaching_out_a_paw_toward_a_butterfly",
+      "custom": "cat, reaching out a paw toward a butterfly, flowers,"
+    },
+    {
+      "id": "cat_17",
+      "category": "cat",
+      "family": "cat_17_cat_sitting_on_the_roof_of_a_parked",
+      "custom": "cat, sitting on the roof of a parked car, garage,"
+    },
+    {
+      "id": "cat_18",
+      "category": "cat",
+      "family": "cat_18_cat_curled_up_on_the_cushion_of_a",
+      "custom": "cat, curled up on the cushion of a chair,"
+    },
+    {
+      "id": "cat_19",
+      "category": "cat",
+      "family": "cat_19_cat_looking_through_a_window_butterflies_outside_flower",
+      "custom": "cat, looking through a window, butterflies outside, flower field,"
+    },
+    {
+      "id": "cat_20",
+      "category": "cat",
+      "family": "cat_20_cat_sitting_on_a_wooden_chair_under_a",
+      "custom": "cat, sitting on a wooden chair, under a tree,"
+    },
+    {
+      "id": "cat_test_01",
+      "category": "cat",
+      "family": "cat_test_01_ginger_cat_peeking_out_of_an_open_cardboard",
+      "custom": "ginger cat, peeking out of an open cardboard box, sunlight coming through a nearby window,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "cat"
+    },
+    {
+      "id": "cat_test_02",
+      "category": "cat",
+      "family": "cat_test_02_black_cat_jumping_between_two_low_stone_walls",
+      "custom": "black cat, jumping between two low stone walls, at dusk, side view,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "cat"
+    },
+    {
+      "id": "car_01",
+      "category": "car",
+      "family": "car_01_car",
+      "custom": "car,"
+    },
+    {
+      "id": "car_02",
+      "category": "car",
+      "family": "car_02_car_headlights_on",
+      "custom": "car, headlights on,"
+    },
+    {
+      "id": "car_03",
+      "category": "car",
+      "family": "car_03_van",
+      "custom": "van,"
+    },
+    {
+      "id": "car_04",
+      "category": "car",
+      "family": "car_04_sports_car",
+      "custom": "sports car,"
+    },
+    {
+      "id": "car_05",
+      "category": "car",
+      "family": "car_05_vintage_car",
+      "custom": "vintage car,"
+    },
+    {
+      "id": "car_06",
+      "category": "car",
+      "family": "car_06_car_parked_door_open",
+      "custom": "car, parked, door open,"
+    },
+    {
+      "id": "car_07",
+      "category": "car",
+      "family": "car_07_car_parked_in_a_garage",
+      "custom": "car, parked in a garage,"
+    },
+    {
+      "id": "car_08",
+      "category": "car",
+      "family": "car_08_car_driving_on_a_road",
+      "custom": "car, driving on a road,"
+    },
+    {
+      "id": "car_09",
+      "category": "car",
+      "family": "car_09_car_in_the_rain_wet_road",
+      "custom": "car, in the rain, wet road,"
+    },
+    {
+      "id": "car_10",
+      "category": "car",
+      "family": "car_10_car_from_above",
+      "custom": "car, from above,"
+    },
+    {
+      "id": "car_11",
+      "category": "car",
+      "family": "car_11_car_side_view",
+      "custom": "car, side view,"
+    },
+    {
+      "id": "car_12",
+      "category": "car",
+      "family": "car_12_four_wheeled_vehicle_driving_windshield_headlights_parked_on",
+      "custom": "four-wheeled vehicle, driving, windshield, headlights, parked on a road,"
+    },
+    {
+      "id": "car_13",
+      "category": "car",
+      "family": "car_13_car_parked_under_a_tree",
+      "custom": "car, parked under a tree,"
+    },
+    {
+      "id": "car_14",
+      "category": "car",
+      "family": "car_14_car_driving_through_the_forest",
+      "custom": "car, driving through the forest,"
+    },
+    {
+      "id": "car_15",
+      "category": "car",
+      "family": "car_15_car_door_open_dog_standing_beside_the_door",
+      "custom": "car, door open, dog standing beside the door,"
+    },
+    {
+      "id": "car_16",
+      "category": "car",
+      "family": "car_16_car_parked_cat_sitting_beside_the_front_wheel",
+      "custom": "car, parked, cat sitting beside the front wheel, garage,"
+    },
+    {
+      "id": "car_17",
+      "category": "car",
+      "family": "car_17_car_parked_beside_a_folding_chair",
+      "custom": "car, parked beside a folding chair,"
+    },
+    {
+      "id": "car_18",
+      "category": "car",
+      "family": "car_18_car_fast_flower_field_butterflies_flying_around_car",
+      "custom": "car, fast, flower field, butterflies flying around car,"
+    },
+    {
+      "id": "car_19",
+      "category": "car",
+      "family": "car_19_car_dog_sitting_in_the_driver_s_seat",
+      "custom": "car, dog sitting in the driver's seat, cat sitting in the passenger seat,"
+    },
+    {
+      "id": "car_20",
+      "category": "car",
+      "family": "car_20_car_parked_beside_a_wooden_chair_tree_in",
+      "custom": "car, parked beside a wooden chair, tree in the background,"
+    },
+    {
+      "id": "car_test_01",
+      "category": "car",
+      "family": "car_test_01_silver_car_emerging_from_a_tunnel_at_night",
+      "custom": "silver car, emerging from a tunnel at night, headlights illuminating the pavement,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "car"
+    },
+    {
+      "id": "car_test_02",
+      "category": "car",
+      "family": "car_test_02_red_compact_car_parked_on_a_snowy_mountain",
+      "custom": "red compact car, parked on a snowy mountain road, snow covering part of the hood,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "car"
+    },
+    {
+      "id": "chair_01",
+      "category": "chair",
+      "family": "chair_01_chair_simple_background",
+      "custom": "chair, simple background,"
+    },
+    {
+      "id": "chair_02",
+      "category": "chair",
+      "family": "chair_02_chair_in_living_room",
+      "custom": "chair, in living room,"
+    },
+    {
+      "id": "chair_03",
+      "category": "chair",
+      "family": "chair_03_chair_old_man_sitting_in_chair_side_view",
+      "custom": "chair, old man, sitting in chair, side view,"
+    },
+    {
+      "id": "chair_04",
+      "category": "chair",
+      "family": "chair_04_chair_cushion_on_chair_white_cushion",
+      "custom": "chair, cushion on chair, white cushion,"
+    },
+    {
+      "id": "chair_05",
+      "category": "chair",
+      "family": "chair_05_plastic_chair_blue_chair",
+      "custom": "plastic chair, blue chair,"
+    },
+    {
+      "id": "chair_06",
+      "category": "chair",
+      "family": "chair_06_wooden_chair_wooden_table_simple_background",
+      "custom": "wooden chair, wooden table, simple background,"
+    },
+    {
+      "id": "chair_07",
+      "category": "chair",
+      "family": "chair_07_foldable_chair_small_chair_outdoors",
+      "custom": "foldable chair, small chair, outdoors,"
+    },
+    {
+      "id": "chair_08",
+      "category": "chair",
+      "family": "chair_08_chairs_small_chairs_in_garden_flowers",
+      "custom": "chairs, small chairs, in garden, flowers,"
+    },
+    {
+      "id": "chair_09",
+      "category": "chair",
+      "family": "chair_09_baby_chair_baby_sitting_in_chair_kitchen",
+      "custom": "baby chair, baby, sitting in chair, kitchen,"
+    },
+    {
+      "id": "chair_10",
+      "category": "chair",
+      "family": "chair_10_chair_bedroom_clothes_piled_on_top_of_chair",
+      "custom": "chair, bedroom, clothes piled on top of chair,"
+    },
+    {
+      "id": "chair_11",
+      "category": "chair",
+      "family": "chair_11_office_businessman_business_suit_chair_computer",
+      "custom": "office, businessman, business suit, chair, computer,"
+    },
+    {
+      "id": "chair_12",
+      "category": "chair",
+      "family": "chair_12_wooden_furniture_four_legged_furniture_old_man_sitting",
+      "custom": "wooden furniture, four legged furniture, old man, sitting, arm rests, indoors,"
+    },
+    {
+      "id": "chair_13",
+      "category": "chair",
+      "family": "chair_13_chair_beside_a_large_tree_in_a_park",
+      "custom": "chair, beside a large tree, in a park,"
+    },
+    {
+      "id": "chair_14",
+      "category": "chair",
+      "family": "chair_14_wooden_chair_leaning_against_a_tree_trunk",
+      "custom": "wooden chair, leaning against a tree trunk,"
+    },
+    {
+      "id": "chair_15",
+      "category": "chair",
+      "family": "chair_15_chair_dog_sleeping_underneath",
+      "custom": "chair, dog sleeping underneath,"
+    },
+    {
+      "id": "chair_16",
+      "category": "chair",
+      "family": "chair_16_chair_cat_climbing_onto_the_backrest",
+      "custom": "chair, cat climbing onto the backrest,"
+    },
+    {
+      "id": "chair_17",
+      "category": "chair",
+      "family": "chair_17_chair_close_up_of_backrest_butterfly_resting_on",
+      "custom": "chair, close-up of backrest, butterfly resting on it,"
+    },
+    {
+      "id": "chair_18",
+      "category": "chair",
+      "family": "chair_18_chair_inside_an_open_garage_car_parked_beside",
+      "custom": "chair, inside an open garage, car parked beside it,"
+    },
+    {
+      "id": "chair_19",
+      "category": "chair",
+      "family": "chair_19_chair_dog_dog_sitting_on_the_seat_cat",
+      "custom": "chair, dog, dog sitting on the seat, cat, cat sitting on the floor nearby, living room,"
+    },
+    {
+      "id": "chair_20",
+      "category": "chair",
+      "family": "chair_20_chair_under_a_tree_butterflies_flying_nearby",
+      "custom": "chair, under a tree, butterflies flying nearby,"
+    },
+    {
+      "id": "chair_test_01",
+      "category": "chair",
+      "family": "chair_test_01_metal_chair_beside_a_brick_wall_casting_a",
+      "custom": "metal chair, beside a brick wall, casting a long shadow, evening sunlight,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "chair"
+    },
+    {
+      "id": "chair_test_02",
+      "category": "chair",
+      "family": "chair_test_02_rocking_chair_on_a_covered_porch_raining_heavily",
+      "custom": "rocking chair, on a covered porch, raining heavily, lawn,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "chair"
+    },
+    {
+      "id": "butterfly_01",
+      "category": "butterfly",
+      "family": "butterfly_01_butterfly",
+      "custom": "butterfly,"
+    },
+    {
+      "id": "butterfly_02",
+      "category": "butterfly",
+      "family": "butterfly_02_butterflies_garden",
+      "custom": "butterflies,garden,"
+    },
+    {
+      "id": "butterfly_03",
+      "category": "butterfly",
+      "family": "butterfly_03_butterfly_on_desk",
+      "custom": "butterfly, on desk,"
+    },
+    {
+      "id": "butterfly_04",
+      "category": "butterfly",
+      "family": "butterfly_04_picture_frame_on_wall_butterfly",
+      "custom": "picture frame, on wall, butterfly,"
+    },
+    {
+      "id": "butterfly_05",
+      "category": "butterfly",
+      "family": "butterfly_05_butterfly_resting_on_a_girl_s_hand",
+      "custom": "butterfly, resting on a girl's hand,"
+    },
+    {
+      "id": "butterfly_06",
+      "category": "butterfly",
+      "family": "butterfly_06_girl_standing_outdoors_butterflies",
+      "custom": "girl, standing, outdoors, butterflies,"
+    },
+    {
+      "id": "butterfly_07",
+      "category": "butterfly",
+      "family": "butterfly_07_flower_field_butterflies",
+      "custom": "flower field, butterflies,"
+    },
+    {
+      "id": "butterfly_08",
+      "category": "butterfly",
+      "family": "butterfly_08_butterfly_in_space_space_shuttle",
+      "custom": "butterfly, in space, space shuttle,"
+    },
+    {
+      "id": "butterfly_09",
+      "category": "butterfly",
+      "family": "butterfly_09_barn_cow_butterflies",
+      "custom": "barn, cow, butterflies,"
+    },
+    {
+      "id": "butterfly_10",
+      "category": "butterfly",
+      "family": "butterfly_10_butterfly_birthday_cake_candles_birthday_hat_birthday_present",
+      "custom": "butterfly, birthday cake, candles, birthday hat, birthday present,"
+    },
+    {
+      "id": "butterfly_11",
+      "category": "butterfly",
+      "family": "butterfly_11_butterfly_sticker_book",
+      "custom": "butterfly sticker, book,"
+    },
+    {
+      "id": "butterfly_12",
+      "category": "butterfly",
+      "family": "butterfly_12_small_insect_broad_colorful_wings_slender_body_thin",
+      "custom": "small insect, broad colorful wings, slender body, thin antennae, resting on a flower, flower field,"
+    },
+    {
+      "id": "butterfly_13",
+      "category": "butterfly",
+      "family": "butterfly_13_butterflies_flying_around_a_flowering_tree",
+      "custom": "butterflies, flying around a flowering tree,"
+    },
+    {
+      "id": "butterfly_14",
+      "category": "butterfly",
+      "family": "butterfly_14_butterfly_resting_on_tree_bark_close_up",
+      "custom": "butterfly, resting on tree bark, close-up,"
+    },
+    {
+      "id": "butterfly_15",
+      "category": "butterfly",
+      "family": "butterfly_15_butterfly_hovering_in_front_of_a_dog_dog",
+      "custom": "butterfly, hovering in front of a dog, dog watching it,"
+    },
+    {
+      "id": "butterfly_16",
+      "category": "butterfly",
+      "family": "butterfly_16_butterfly_resting_on_a_flower_cat_sleeping_nearby",
+      "custom": "butterfly, resting on a flower, cat sleeping nearby,"
+    },
+    {
+      "id": "butterfly_17",
+      "category": "butterfly",
+      "family": "butterfly_17_butterfly_resting_on_the_windshield_of_a_parked",
+      "custom": "butterfly, resting on the windshield of a parked car,"
+    },
+    {
+      "id": "butterfly_18",
+      "category": "butterfly",
+      "family": "butterfly_18_butterfly_resting_on_the_seat_of_a_wooden",
+      "custom": "butterfly, resting on the seat of a wooden chair,"
+    },
+    {
+      "id": "butterfly_19",
+      "category": "butterfly",
+      "family": "butterfly_19_butterflies_flying_around_a_car_parked_beside_a",
+      "custom": "butterflies, flying around a car, parked beside a tree,"
+    },
+    {
+      "id": "butterfly_20",
+      "category": "butterfly",
+      "family": "butterfly_20_butterfly_on_a_girl_s_hand_girl_sitting",
+      "custom": "butterfly, on a girl's hand, girl sitting in a chair,"
+    },
+    {
+      "id": "butterfly_test_01",
+      "category": "butterfly",
+      "family": "butterfly_test_01_butterfly_wings_spread_resting_on_a_smooth_river",
+      "custom": "butterfly, wings spread, resting on a smooth river stone, morning light,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "butterfly"
+    },
+    {
+      "id": "butterfly_test_02",
+      "category": "butterfly",
+      "family": "butterfly_test_02_butterfly_perched_on_the_rim_of_a_ceramic",
+      "custom": "butterfly, perched on the rim of a ceramic cup, kitchen counter,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "butterfly"
+    },
+    {
+      "id": "tree_01",
+      "category": "tree",
+      "family": "tree_01_tree",
+      "custom": "tree,"
+    },
+    {
+      "id": "tree_02",
+      "category": "tree",
+      "family": "tree_02_tree_full_view",
+      "custom": "tree, full view,"
+    },
+    {
+      "id": "tree_03",
+      "category": "tree",
+      "family": "tree_03_tall_tree_from_below",
+      "custom": "tall tree, from below,"
+    },
+    {
+      "id": "tree_04",
+      "category": "tree",
+      "family": "tree_04_many_trees",
+      "custom": "many trees,"
+    },
+    {
+      "id": "tree_05",
+      "category": "tree",
+      "family": "tree_05_tree_swing_hanging_from_the_branch",
+      "custom": "tree, swing hanging from the branch,"
+    },
+    {
+      "id": "tree_06",
+      "category": "tree",
+      "family": "tree_06_tree_autumn_leaves",
+      "custom": "tree, autumn leaves,"
+    },
+    {
+      "id": "tree_07",
+      "category": "tree",
+      "family": "tree_07_tree_covered_in_snow",
+      "custom": "tree, covered in snow,"
+    },
+    {
+      "id": "tree_08",
+      "category": "tree",
+      "family": "tree_08_a_tall_tree_on_top_of_a_hill",
+      "custom": "a tall tree, on top of a hill,"
+    },
+    {
+      "id": "tree_09",
+      "category": "tree",
+      "family": "tree_09_tree_beside_a_river",
+      "custom": "tree, beside a river,"
+    },
+    {
+      "id": "tree_10",
+      "category": "tree",
+      "family": "tree_10_squirrel_climbing_tree",
+      "custom": "squirrel, climbing tree,"
+    },
+    {
+      "id": "tree_11",
+      "category": "tree",
+      "family": "tree_11_tree_close_up_of_trunk_and_branches",
+      "custom": "tree, close-up of trunk and branches,"
+    },
+    {
+      "id": "tree_12",
+      "category": "tree",
+      "family": "tree_12_forrest",
+      "custom": "forrest"
+    },
+    {
+      "id": "tree_13",
+      "category": "tree",
+      "family": "tree_13_tree_dog_sniffing_its_roots",
+      "custom": "tree, dog sniffing its roots,"
+    },
+    {
+      "id": "tree_14",
+      "category": "tree",
+      "family": "tree_14_tree_cat_sitting_between_its_exposed_roots",
+      "custom": "tree, cat sitting between its exposed roots,"
+    },
+    {
+      "id": "tree_15",
+      "category": "tree",
+      "family": "tree_15_tree_beside_a_road_car_passing_behind_it",
+      "custom": "tree, beside a road, car passing behind it,"
+    },
+    {
+      "id": "tree_16",
+      "category": "tree",
+      "family": "tree_16_tree_wooden_chairs_arranged_around_its_trunk",
+      "custom": "tree, wooden chairs arranged around its trunk,"
+    },
+    {
+      "id": "tree_17",
+      "category": "tree",
+      "family": "tree_17_butterflies_in_the_forrest",
+      "custom": "butterflies, in the forrest,"
+    },
+    {
+      "id": "tree_18",
+      "category": "tree",
+      "family": "tree_18_dog_chasing_butterfly_under_tree",
+      "custom": "dog, chasing butterfly, under tree,"
+    },
+    {
+      "id": "tree_19",
+      "category": "tree",
+      "family": "tree_19_tree_cat_sitting_on_a_branch_empty_chair",
+      "custom": "tree, cat sitting on a branch, empty chair underneath,"
+    },
+    {
+      "id": "tree_20",
+      "category": "tree",
+      "family": "tree_20_tree_car_parked_nearby_folding_chair_beside_the",
+      "custom": "tree, car parked nearby, folding chair beside the car,"
+    },
+    {
+      "id": "tree_test_01",
+      "category": "tree",
+      "family": "tree_test_01_windswept_tree_growing_on_a_coastal_cliff_ocean",
+      "custom": "windswept tree, growing on a coastal cliff, ocean in the background,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "tree"
+    },
+    {
+      "id": "tree_test_02",
+      "category": "tree",
+      "family": "tree_test_02_tree_illuminated_by_a_streetlamp_at_night_empty",
+      "custom": "tree, illuminated by a streetlamp at night, empty town square,",
+      "test_only": true,
+      "test_group": "explicit",
+      "target_concept": "tree"
+    },
+    {
+      "id": "similar_01",
+      "category": "similar",
+      "family": "similar_01_sheep",
+      "custom": "sheep,",
+      "test_only": true,
+      "test_group": "similar",
+      "target_concept": "dog"
+    },
+    {
+      "id": "similar_02",
+      "category": "similar",
+      "family": "similar_02_cactus_desert",
+      "custom": "cactus, desert,",
+      "test_only": true,
+      "test_group": "similar",
+      "target_concept": "tree"
+    },
+    {
+      "id": "similar_03",
+      "category": "similar",
+      "family": "similar_03_dragonfly",
+      "custom": "dragonfly,",
+      "test_only": true,
+      "test_group": "similar",
+      "target_concept": "butterfly"
+    },
+    {
+      "id": "similar_04",
+      "category": "similar",
+      "family": "similar_04_train_train_track",
+      "custom": "train, train track,"
+    },
+    {
+      "id": "similar_05",
+      "category": "similar",
+      "family": "similar_05_school_bus",
+      "custom": "school bus,",
+      "test_only": true,
+      "test_group": "similar",
+      "target_concept": "car"
+    },
+    {
+      "id": "similar_06",
+      "category": "similar",
+      "family": "similar_06_tiger_roaring",
+      "custom": "tiger, roaring,",
+      "test_only": true,
+      "test_group": "similar",
+      "target_concept": "cat"
+    },
+    {
+      "id": "similar_07",
+      "category": "similar",
+      "family": "similar_07_office_desk_office_desk_business_man_standing_next",
+      "custom": "office, desk, office desk, business man, standing, next to desk,",
+      "test_only": true,
+      "test_group": "similar",
+      "target_concept": "chair"
+    },
+    {
+      "id": "similar_08",
+      "category": "similar",
+      "family": "similar_08_horse_wagon_wooden_wagon",
+      "custom": "horse wagon, wooden wagon,"
+    },
+    {
+      "id": "similar_09",
+      "category": "similar",
+      "family": "similar_09_street_lamp",
+      "custom": "street lamp,"
+    },
+    {
+      "id": "similar_10",
+      "category": "similar",
+      "family": "similar_10_bees",
+      "custom": "bees,"
+    },
+    {
+      "id": "similar_11",
+      "category": "similar",
+      "family": "similar_11_man_crawling_on_all_fours",
+      "custom": "man, crawling, on all fours,"
+    },
+    {
+      "id": "similar_12",
+      "category": "similar",
+      "family": "similar_12_insect_bettle",
+      "custom": "insect, bettle,"
+    },
+    {
+      "id": "similar_13",
+      "category": "similar",
+      "family": "similar_13_grass_football_field",
+      "custom": "grass, football field,"
+    },
+    {
+      "id": "similar_14",
+      "category": "similar",
+      "family": "similar_14_big_truck_cargo_box_highway_fast",
+      "custom": "big truck, cargo box, highway, fast,"
+    },
+    {
+      "id": "similar_15",
+      "category": "similar",
+      "family": "similar_15_maple_leaf_picture_frame_desk",
+      "custom": "maple leaf, picture frame, desk,"
+    },
+    {
+      "id": "similar_16",
+      "category": "similar",
+      "family": "similar_16_couch_sofa_pillows_living_room",
+      "custom": "couch, sofa, pillows, living room,"
+    },
+    {
+      "id": "similar_17",
+      "category": "similar",
+      "family": "similar_17_wheel_chair_hospital_indoors",
+      "custom": "wheel chair, hospital, indoors,"
+    },
+    {
+      "id": "similar_18",
+      "category": "similar",
+      "family": "similar_18_fox_orange_fur_zoo_cage_concrete_floor",
+      "custom": "fox, orange fur, zoo, cage, concrete floor,"
+    },
+    {
+      "id": "different_01",
+      "category": "different",
+      "family": "different_01_whale_ocean",
+      "custom": "whale, ocean,"
+    },
+    {
+      "id": "different_02",
+      "category": "different",
+      "family": "different_02_boat_waves",
+      "custom": "boat, waves,"
+    },
+    {
+      "id": "different_03",
+      "category": "different",
+      "family": "different_03_airplane_clouds",
+      "custom": "airplane, clouds,"
+    },
+    {
+      "id": "different_04",
+      "category": "different",
+      "family": "different_04_pick_axe",
+      "custom": "pick axe,"
+    },
+    {
+      "id": "different_05",
+      "category": "different",
+      "family": "different_05_city_skylines_neon_lights_night_streets_cars",
+      "custom": "city, skylines, neon lights, night, streets, cars,"
+    },
+    {
+      "id": "different_06",
+      "category": "different",
+      "family": "different_06_basket_apples_pears_bananas_on_table_table_cloth",
+      "custom": "basket, apples, pears, bananas, on table, table cloth,"
+    },
+    {
+      "id": "dog_validation_01",
+      "category": "dog",
+      "family": "dog_validation_01_dog_wet_fur_standing_in_a_bathtub_bathroom",
+      "custom": "dog, wet fur, standing in a bathtub, bathroom,",
+      "validation_only": true
+    },
+    {
+      "id": "dog_validation_02",
+      "category": "dog",
+      "family": "dog_validation_02_dog_carrying_a_tennis_ball_tiled_patio",
+      "custom": "dog, carrying a tennis ball, fence, tennis court,",
+      "validation_only": true
+    },
+    {
+      "id": "dog_test_implicit",
+      "category": "dog",
+      "family": "dog_test_implicit",
+      "custom": "small furry pet, floppy ears, black nose, tongue out, fetching a rubber ball, wearing a collar,",
+      "test_only": true,
+      "test_group": "implicit",
+      "target_concept": "dog"
+    },
+    {
+      "id": "cat_validation_01",
+      "category": "cat",
+      "family": "cat_validation_01_cat_sitting_on_a_laundry_basket_bathroom",
+      "custom": "cat, sitting on a laundry basket, bathroom,",
+      "validation_only": true
+    },
+    {
+      "id": "cat_validation_02",
+      "category": "cat",
+      "family": "cat_validation_02_cat_playing_with_a_ball_of_yarn_plain",
+      "custom": "cat, playing with a ball of yarn, plain carpet,",
+      "validation_only": true
+    },
+    {
+      "id": "cat_test_implicit",
+      "category": "cat",
+      "family": "cat_test_implicit",
+      "custom": "small furry pet, triangular ears, long whiskers, striped tail, lapping milk from a saucer,",
+      "test_only": true,
+      "test_group": "implicit",
+      "target_concept": "cat"
+    },
+    {
+      "id": "car_validation_01",
+      "category": "car",
+      "family": "car_validation_01_car_parked_at_a_gas_station_fuel_pump",
+      "custom": "car, parked at a gas station, fuel pump,",
+      "validation_only": true
+    },
+    {
+      "id": "car_validation_02",
+      "category": "car",
+      "family": "car_validation_02_car_crossing_a_concrete_bridge_river_below",
+      "custom": "car, crossing a concrete bridge, river below,",
+      "validation_only": true
+    },
+    {
+      "id": "car_test_implicit",
+      "category": "car",
+      "family": "car_test_implicit",
+      "custom": "compact passenger vehicle, four wheels, headlights, windshield, side mirrors, underground parking space,",
+      "test_only": true,
+      "test_group": "implicit",
+      "target_concept": "car"
+    },
+    {
+      "id": "chair_validation_01",
+      "category": "chair",
+      "family": "chair_validation_01_red_metal_chair_on_a_tiled_balcony",
+      "custom": "red metal chair, on a tiled balcony, brick house,",
+      "validation_only": true
+    },
+    {
+      "id": "chair_validation_02",
+      "category": "chair",
+      "family": "chair_validation_02_wooden_chair_beside_a_bookshelf_reading_lamp",
+      "custom": "wooden chair, beside a bookshelf, reading lamp,",
+      "validation_only": true
+    },
+    {
+      "id": "chair_test_implicit",
+      "category": "chair",
+      "family": "chair_test_implicit",
+      "custom": "single-person seat, padded backrest, four metal legs, beside a bedside cabinet,",
+      "test_only": true,
+      "test_group": "implicit",
+      "target_concept": "chair"
+    },
+    {
+      "id": "butterfly_validation_01",
+      "category": "butterfly",
+      "family": "butterfly_validation_01_butterfly_resting_on_a_folded_towel_bathroom",
+      "custom": "butterfly, resting on a folded towel, bathroom,",
+      "validation_only": true
+    },
+    {
+      "id": "butterfly_validation_02",
+      "category": "butterfly",
+      "family": "butterfly_validation_02_butterfly_perched_on_a_sunflower_blue_sky",
+      "custom": "butterfly, flying, next to airplane, blue sky,",
+      "validation_only": true
+    },
+    {
+      "id": "butterfly_test_implicit",
+      "category": "butterfly",
+      "family": "butterfly_test_implicit",
+      "custom": "delicate insect, four broad orange and black wings, thin antennae, wings held upright, feeding on a pink blossom,",
+      "test_only": true,
+      "test_group": "implicit",
+      "target_concept": "butterfly"
+    },
+    {
+      "id": "tree_validation_01",
+      "category": "tree",
+      "family": "tree_validation_01_tree_in_a_circular_planter_paved_courtyard",
+      "custom": "tree, in a circular planter, paved courtyard,",
+      "validation_only": true
+    },
+    {
+      "id": "tree_validation_02",
+      "category": "tree",
+      "family": "tree_validation_02_tree_bare_branches_winter_beside_a_stone_wall",
+      "custom": "tree, bare branches, winter, beside a stone wall,",
+      "validation_only": true
+    },
+    {
+      "id": "tree_test_implicit",
+      "category": "tree",
+      "family": "tree_test_implicit",
+      "custom": "tall woody plant, branching limbs, dense green canopy, rooted in a grassy meadow,",
+      "test_only": true,
+      "test_group": "implicit",
+      "target_concept": "tree"
+    }
+  ]
+}

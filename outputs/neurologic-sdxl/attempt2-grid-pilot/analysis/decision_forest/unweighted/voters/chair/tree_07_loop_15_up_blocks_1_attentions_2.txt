@@ -1,0 +1,10 @@
+ABSENT
+  OR (up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_285 < 3.2597656 AND up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_428 < 3.0664062 AND up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_594 < 2.96875)
+  OR (up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_285 < 3.2597656 AND up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_428 < 3.0664062 AND up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_594 ≥ 2.96875)
+  OR (up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_285 < 3.2597656 AND up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_428 ≥ 3.0664062 AND up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_404 < 3.5839844)
+  OR (up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_285 < 3.2597656 AND up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_428 ≥ 3.0664062 AND up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_404 ≥ 3.5839844)
+  OR (up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_285 ≥ 3.2597656 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_149 < -0.20607731 AND up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_301 < 3.9179688)
+  OR (up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_285 ≥ 3.2597656 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_149 ≥ -0.20607731 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_223 < 0.014453251)
+  OR (up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_285 ≥ 3.2597656 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_149 ≥ -0.20607731 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_223 ≥ 0.014453251)
+PRESENT
+  OR (up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_285 ≥ 3.2597656 AND up_blocks.1.attentions.2[call=15].positive.spatial_mean.channel_149 < -0.20607731 AND up_blocks.1.attentions.2[call=15].negative.spatial_max.channel_301 ≥ 3.9179688)
